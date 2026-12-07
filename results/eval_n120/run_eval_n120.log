@@ -1,0 +1,1019 @@
+[Turn 1 Stage A] Loading Goedel-Prover-V2-8B NF4 for 600 pending jobs...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<03:29,  1.90it/s]Loading weights:   1%|          | 2/399 [00:01<03:18,  2.00it/s]Loading weights:   1%|          | 4/399 [00:01<01:33,  4.24it/s]Loading weights:   3%|▎         | 10/399 [00:01<00:29, 13.06it/s]Loading weights:   4%|▍         | 17/399 [00:01<00:17, 21.83it/s]Loading weights:   7%|▋         | 27/399 [00:01<00:10, 35.89it/s]Loading weights:   9%|▉         | 37/399 [00:01<00:07, 48.05it/s]Loading weights:  11%|█▏        | 45/399 [00:01<00:06, 53.84it/s]Loading weights:  13%|█▎        | 52/399 [00:01<00:06, 54.20it/s]Loading weights:  15%|█▌        | 60/399 [00:02<00:05, 58.10it/s]Loading weights:  18%|█▊        | 70/399 [00:02<00:05, 64.17it/s]Loading weights:  20%|█▉        | 78/399 [00:02<00:04, 66.27it/s]Loading weights:  21%|██▏       | 85/399 [00:02<00:05, 60.95it/s]Loading weights:  23%|██▎       | 92/399 [00:02<00:05, 61.36it/s]Loading weights:  25%|██▍       | 99/399 [00:02<00:04, 62.00it/s]Loading weights:  27%|██▋       | 106/399 [00:02<00:05, 54.62it/s]Loading weights:  29%|██▉       | 115/399 [00:02<00:04, 58.62it/s]Loading weights:  31%|███▏      | 125/399 [00:03<00:04, 64.49it/s]Loading weights:  33%|███▎      | 132/399 [00:03<00:04, 64.88it/s]Loading weights:  35%|███▍      | 139/399 [00:03<00:04, 59.15it/s]Loading weights:  37%|███▋      | 148/399 [00:03<00:03, 63.14it/s]Loading weights:  40%|███▉      | 158/399 [00:03<00:03, 68.51it/s]Loading weights:  41%|████▏     | 165/399 [00:03<00:03, 67.91it/s]Loading weights:  43%|████▎     | 172/399 [00:03<00:03, 59.25it/s]Loading weights:  45%|████▌     | 181/399 [00:03<00:03, 61.68it/s]Loading weights:  48%|████▊     | 191/399 [00:04<00:03, 67.27it/s]Loading weights:  50%|████▉     | 198/399 [00:04<00:03, 65.57it/s]Loading weights:  51%|█████▏    | 205/399 [00:04<00:03, 58.82it/s]Loading weights:  54%|█████▎    | 214/399 [00:04<00:03, 60.55it/s]Loading weights:  56%|█████▌    | 222/399 [00:04<00:02, 65.20it/s]Loading weights:  57%|█████▋    | 229/399 [00:04<00:02, 60.02it/s]Loading weights:  59%|█████▉    | 236/399 [00:04<00:02, 58.88it/s]Loading weights:  62%|██████▏   | 246/399 [00:04<00:02, 63.84it/s]Loading weights:  64%|██████▍   | 257/399 [00:05<00:02, 69.73it/s]Loading weights:  66%|██████▋   | 265/399 [00:05<00:01, 70.29it/s]Loading weights:  68%|██████▊   | 273/399 [00:05<00:02, 60.76it/s]Loading weights:  70%|███████   | 280/399 [00:05<00:01, 62.16it/s]Loading weights:  73%|███████▎  | 291/399 [00:05<00:01, 67.69it/s]Loading weights:  75%|███████▌  | 301/399 [00:05<00:01, 74.59it/s]Loading weights:  78%|███████▊  | 310/399 [00:05<00:01, 78.54it/s]Loading weights:  80%|███████▉  | 319/399 [00:05<00:01, 73.40it/s]Loading weights:  82%|████████▏ | 327/399 [00:06<00:01, 63.71it/s]Loading weights:  84%|████████▍ | 335/399 [00:06<00:01, 63.28it/s]Loading weights:  86%|████████▋ | 345/399 [00:06<00:00, 68.55it/s]Loading weights:  88%|████████▊ | 353/399 [00:06<00:00, 68.18it/s]Loading weights:  90%|█████████ | 360/399 [00:06<00:00, 64.53it/s]Loading weights:  92%|█████████▏| 368/399 [00:06<00:00, 65.23it/s]Loading weights:  95%|█████████▍| 378/399 [00:06<00:00, 69.15it/s]Loading weights:  96%|█████████▋| 385/399 [00:06<00:00, 68.60it/s]Loading weights:  98%|█████████▊| 392/399 [00:07<00:00, 57.04it/s]Loading weights: 100%|██████████| 399/399 [00:07<00:00, 55.47it/s]
+  [Cache Parity] EXACT MATCH (64/64 tokens) on ee0e87ac (Full_History)
+  [T1] ee0e87ac Full_History: tok=1788 mode=passthrough_full oom=False vram=6313MB gpu=35633ms
+  [T1] ee0e87ac Sliding_Window_Recent: REUSED from Full_History (tok=1788, sha=18db0257)
+  [T1] ee0e87ac Syntactic_G1G2_Fixed: tok=770 mode=baseline oom=False vram=6091MB gpu=37128ms
+  [T1] ee0e87ac Strip_Comments: tok=1788 mode=baseline oom=False vram=6313MB gpu=39711ms
+  [T1] ee0e87ac Graph_RePrompt: REUSED from Full_History (tok=1788, sha=18db0257)
+  [T1] c2f719ee Full_History: tok=1734 mode=passthrough_full oom=False vram=6302MB gpu=54264ms
+  [T1] c2f719ee Sliding_Window_Recent: REUSED from Full_History (tok=1734, sha=d6a20265)
+  [T1] c2f719ee Syntactic_G1G2_Fixed: tok=766 mode=baseline oom=False vram=6089MB gpu=55519ms
+  [T1] c2f719ee Strip_Comments: tok=1567 mode=baseline oom=False vram=6265MB gpu=52437ms
+  [T1] c2f719ee Graph_RePrompt: REUSED from Full_History (tok=1734, sha=d6a20265)
+  [T1] ee015435 Full_History: tok=1967 mode=passthrough_full oom=False vram=6353MB gpu=55748ms
+  [T1] ee015435 Sliding_Window_Recent: REUSED from Full_History (tok=1967, sha=a06397b8)
+  [T1] ee015435 Syntactic_G1G2_Fixed: tok=1917 mode=baseline oom=False vram=6342MB gpu=22893ms
+  [T1] ee015435 Strip_Comments: tok=1332 mode=baseline oom=False vram=6212MB gpu=55292ms
+  [T1] ee015435 Graph_RePrompt: REUSED from Full_History (tok=1967, sha=a06397b8)
+  [T1] afbefb89 Full_History: tok=1598 mode=passthrough_full oom=False vram=6273MB gpu=32125ms
+  [T1] afbefb89 Sliding_Window_Recent: REUSED from Full_History (tok=1598, sha=9b5f205a)
+  [T1] afbefb89 Syntactic_G1G2_Fixed: tok=1556 mode=baseline oom=False vram=6264MB gpu=16428ms
+  [T1] afbefb89 Strip_Comments: tok=696 mode=baseline oom=False vram=6073MB gpu=56120ms
+  [T1] afbefb89 Graph_RePrompt: REUSED from Full_History (tok=1598, sha=9b5f205a)
+  [T1] 30390e15 Full_History: tok=2589 mode=passthrough_full oom=False vram=6488MB gpu=9163ms
+  [T1] 30390e15 Sliding_Window_Recent: REUSED from Full_History (tok=2589, sha=77f81209)
+  [T1] 30390e15 Syntactic_G1G2_Fixed: tok=2255 mode=baseline oom=False vram=6416MB gpu=9236ms
+  [T1] 30390e15 Strip_Comments: tok=2559 mode=baseline oom=False vram=6481MB gpu=9080ms
+  [T1] 30390e15 Graph_RePrompt: REUSED from Full_History (tok=2589, sha=77f81209)
+  [T1] 163979af Full_History: tok=2263 mode=passthrough_full oom=False vram=6423MB gpu=18867ms
+  [T1] 163979af Sliding_Window_Recent: REUSED from Full_History (tok=2263, sha=225a6ec5)
+  [T1] 163979af Syntactic_G1G2_Fixed: tok=677 mode=baseline oom=False vram=6071MB gpu=39490ms
+  [T1] 163979af Strip_Comments: tok=1824 mode=baseline oom=False vram=6322MB gpu=7263ms
+  [T1] 163979af Graph_RePrompt: REUSED from Full_History (tok=2263, sha=225a6ec5)
+  [T1] 2c4c7f91 Full_History: tok=2035 mode=passthrough_full oom=False vram=6369MB gpu=21961ms
+  [T1] 2c4c7f91 Sliding_Window_Recent: REUSED from Full_History (tok=2035, sha=39c3efc7)
+  [T1] 2c4c7f91 Syntactic_G1G2_Fixed: tok=1942 mode=baseline oom=False vram=6347MB gpu=26426ms
+  [T1] 2c4c7f91 Strip_Comments: tok=1922 mode=baseline oom=False vram=6343MB gpu=24129ms
+  [T1] 2c4c7f91 Graph_RePrompt: REUSED from Full_History (tok=2035, sha=39c3efc7)
+  [T1] a4b85e17 Full_History: tok=1764 mode=passthrough_full oom=False vram=6308MB gpu=26731ms
+  [T1] a4b85e17 Sliding_Window_Recent: REUSED from Full_History (tok=1764, sha=78910864)
+  [T1] a4b85e17 Syntactic_G1G2_Fixed: tok=1239 mode=baseline oom=False vram=6194MB gpu=32964ms
+  [T1] a4b85e17 Strip_Comments: tok=1278 mode=baseline oom=False vram=6201MB gpu=23881ms
+  [T1] a4b85e17 Graph_RePrompt: REUSED from Full_History (tok=1764, sha=78910864)
+  [T1] 414ac6b1 Full_History: tok=1680 mode=passthrough_full oom=False vram=6291MB gpu=45477ms
+  [T1] 414ac6b1 Sliding_Window_Recent: REUSED from Full_History (tok=1680, sha=b3a9181e)
+  [T1] 414ac6b1 Syntactic_G1G2_Fixed: tok=953 mode=baseline oom=False vram=6131MB gpu=54310ms
+  [T1] 414ac6b1 Strip_Comments: tok=1074 mode=baseline oom=False vram=6157MB gpu=42150ms
+  [T1] 414ac6b1 Graph_RePrompt: REUSED from Full_History (tok=1680, sha=b3a9181e)
+  [T1] dc9d83c3 Full_History: tok=2245 mode=passthrough_full oom=False vram=6415MB gpu=64257ms
+  [T1] dc9d83c3 Sliding_Window_Recent: REUSED from Full_History (tok=2245, sha=48d1f2fe)
+  [T1] dc9d83c3 Syntactic_G1G2_Fixed: tok=825 mode=baseline oom=False vram=6101MB gpu=4309ms
+  [T1] dc9d83c3 Strip_Comments: tok=1825 mode=baseline oom=False vram=6322MB gpu=60418ms
+  [T1] dc9d83c3 Graph_RePrompt: REUSED from Full_History (tok=2245, sha=48d1f2fe)
+  [T1] c6d4f82d Full_History: tok=1885 mode=passthrough_full oom=False vram=6336MB gpu=39090ms
+  [T1] c6d4f82d Sliding_Window_Recent: REUSED from Full_History (tok=1885, sha=2a36c473)
+  [T1] c6d4f82d Syntactic_G1G2_Fixed: tok=1372 mode=baseline oom=False vram=6221MB gpu=44868ms
+  [T1] c6d4f82d Strip_Comments: tok=1222 mode=baseline oom=False vram=6191MB gpu=20198ms
+  [T1] c6d4f82d Graph_RePrompt: REUSED from Full_History (tok=1885, sha=2a36c473)
+  [T1] 06ec654b Full_History: tok=1895 mode=passthrough_full oom=False vram=6337MB gpu=19987ms
+  [T1] 06ec654b Sliding_Window_Recent: REUSED from Full_History (tok=1895, sha=aaea4e98)
+  [T1] 06ec654b Syntactic_G1G2_Fixed: tok=889 mode=baseline oom=False vram=6117MB gpu=39052ms
+  [T1] 06ec654b Strip_Comments: tok=1456 mode=baseline oom=False vram=6240MB gpu=20474ms
+  [T1] 06ec654b Graph_RePrompt: REUSED from Full_History (tok=1895, sha=aaea4e98)
+  [T1] 2655db2e Full_History: tok=2275 mode=passthrough_full oom=False vram=6423MB gpu=19345ms
+  [T1] 2655db2e Sliding_Window_Recent: REUSED from Full_History (tok=2275, sha=5c40d0b3)
+  [T1] 2655db2e Syntactic_G1G2_Fixed: tok=1764 mode=baseline oom=False vram=6308MB gpu=36785ms
+  [T1] 2655db2e Strip_Comments: tok=1339 mode=baseline oom=False vram=6213MB gpu=22216ms
+  [T1] 2655db2e Graph_RePrompt: REUSED from Full_History (tok=2275, sha=5c40d0b3)
+  [T1] b5cb392b Full_History: tok=1395 mode=passthrough_full oom=False vram=6227MB gpu=55767ms
+  [T1] b5cb392b Sliding_Window_Recent: REUSED from Full_History (tok=1395, sha=4656d077)
+  [T1] b5cb392b Syntactic_G1G2_Fixed: tok=508 mode=baseline oom=False vram=6032MB gpu=44416ms
+  [T1] b5cb392b Strip_Comments: tok=1050 mode=baseline oom=False vram=6151MB gpu=55687ms
+  [T1] b5cb392b Graph_RePrompt: REUSED from Full_History (tok=1395, sha=4656d077)
+  [T1] 70ba7d47 Full_History: tok=1891 mode=passthrough_full oom=False vram=6336MB gpu=56064ms
+  [T1] 70ba7d47 Sliding_Window_Recent: REUSED from Full_History (tok=1891, sha=0df18858)
+  [T1] 70ba7d47 Syntactic_G1G2_Fixed: tok=1298 mode=baseline oom=False vram=6205MB gpu=48613ms
+  [T1] 70ba7d47 Strip_Comments: tok=1328 mode=baseline oom=False vram=6211MB gpu=55750ms
+  [T1] 70ba7d47 Graph_RePrompt: REUSED from Full_History (tok=1891, sha=0df18858)
+  [T1] 7099cf8f Full_History: tok=1508 mode=passthrough_full oom=False vram=6251MB gpu=29987ms
+  [T1] 7099cf8f Sliding_Window_Recent: REUSED from Full_History (tok=1508, sha=34cd326e)
+  [T1] 7099cf8f Syntactic_G1G2_Fixed: tok=1044 mode=baseline oom=False vram=6150MB gpu=36092ms
+  [T1] 7099cf8f Strip_Comments: tok=952 mode=baseline oom=False vram=6131MB gpu=21278ms
+  [T1] 7099cf8f Graph_RePrompt: REUSED from Full_History (tok=1508, sha=34cd326e)
+  [T1] 53e6e720 Full_History: tok=2235 mode=passthrough_full oom=False vram=6411MB gpu=28253ms
+  [T1] 53e6e720 Sliding_Window_Recent: REUSED from Full_History (tok=2235, sha=9934a2e5)
+  [T1] 53e6e720 Syntactic_G1G2_Fixed: tok=1279 mode=baseline oom=False vram=6201MB gpu=14907ms
+  [T1] 53e6e720 Strip_Comments: tok=1648 mode=baseline oom=False vram=6282MB gpu=52674ms
+  [T1] 53e6e720 Graph_RePrompt: REUSED from Full_History (tok=2235, sha=9934a2e5)
+  [T1] 774891cf Full_History: tok=1766 mode=passthrough_full oom=False vram=6309MB gpu=46757ms
+  [T1] 774891cf Sliding_Window_Recent: REUSED from Full_History (tok=1766, sha=c1eec08c)
+  [T1] 774891cf Syntactic_G1G2_Fixed: tok=1428 mode=baseline oom=False vram=6234MB gpu=48598ms
+  [T1] 774891cf Strip_Comments: tok=1411 mode=baseline oom=False vram=6230MB gpu=43228ms
+  [T1] 774891cf Graph_RePrompt: REUSED from Full_History (tok=1766, sha=c1eec08c)
+  [T1] e0f3dada Full_History: tok=2090 mode=passthrough_full oom=False vram=6380MB gpu=6441ms
+  [T1] e0f3dada Sliding_Window_Recent: REUSED from Full_History (tok=2090, sha=ce9fe935)
+  [T1] e0f3dada Syntactic_G1G2_Fixed: tok=2090 mode=baseline oom=False vram=6380MB gpu=6451ms
+  [T1] e0f3dada Strip_Comments: tok=1090 mode=baseline oom=False vram=6162MB gpu=5915ms
+  [T1] e0f3dada Graph_RePrompt: REUSED from Full_History (tok=2090, sha=ce9fe935)
+  [T1] acd9ac9d Full_History: tok=1678 mode=passthrough_full oom=False vram=6289MB gpu=34188ms
+  [T1] acd9ac9d Sliding_Window_Recent: REUSED from Full_History (tok=1678, sha=6881b890)
+  [T1] acd9ac9d Syntactic_G1G2_Fixed: tok=521 mode=baseline oom=False vram=6037MB gpu=5110ms
+  [T1] acd9ac9d Strip_Comments: tok=1345 mode=baseline oom=False vram=6216MB gpu=43347ms
+  [T1] acd9ac9d Graph_RePrompt: REUSED from Full_History (tok=1678, sha=6881b890)
+  [T1] aee8b880 Full_History: tok=1521 mode=passthrough_full oom=False vram=6256MB gpu=53259ms
+  [T1] aee8b880 Sliding_Window_Recent: REUSED from Full_History (tok=1521, sha=e9379c6f)
+  [T1] aee8b880 Syntactic_G1G2_Fixed: tok=1460 mode=baseline oom=False vram=6241MB gpu=54253ms
+  [T1] aee8b880 Strip_Comments: tok=1137 mode=baseline oom=False vram=6171MB gpu=54995ms
+  [T1] aee8b880 Graph_RePrompt: REUSED from Full_History (tok=1521, sha=e9379c6f)
+  [T1] 44704db1 Full_History: tok=1726 mode=passthrough_full oom=False vram=6299MB gpu=7043ms
+  [T1] 44704db1 Sliding_Window_Recent: REUSED from Full_History (tok=1726, sha=ab2c9acf)
+  [T1] 44704db1 Syntactic_G1G2_Fixed: tok=1561 mode=baseline oom=False vram=6264MB gpu=13202ms
+  [T1] 44704db1 Strip_Comments: tok=1417 mode=baseline oom=False vram=6231MB gpu=6781ms
+  [T1] 44704db1 Graph_RePrompt: REUSED from Full_History (tok=1726, sha=ab2c9acf)
+  [T1] 90ad9872 Full_History: tok=1677 mode=passthrough_full oom=False vram=6288MB gpu=14860ms
+  [T1] 90ad9872 Sliding_Window_Recent: REUSED from Full_History (tok=1677, sha=3bfce148)
+  [T1] 90ad9872 Syntactic_G1G2_Fixed: tok=1320 mode=baseline oom=False vram=6210MB gpu=13943ms
+  [T1] 90ad9872 Strip_Comments: tok=1385 mode=baseline oom=False vram=6224MB gpu=27366ms
+  [T1] 90ad9872 Graph_RePrompt: REUSED from Full_History (tok=1677, sha=3bfce148)
+  [T1] 96172586 Full_History: tok=1751 mode=passthrough_full oom=False vram=6307MB gpu=55813ms
+  [T1] 96172586 Sliding_Window_Recent: REUSED from Full_History (tok=1751, sha=1944c240)
+  [T1] 96172586 Syntactic_G1G2_Fixed: tok=1457 mode=baseline oom=False vram=6240MB gpu=20424ms
+  [T1] 96172586 Strip_Comments: tok=1359 mode=baseline oom=False vram=6220MB gpu=48336ms
+  [T1] 96172586 Graph_RePrompt: REUSED from Full_History (tok=1751, sha=1944c240)
+  [T1] 4b794509 Full_History: tok=1867 mode=passthrough_full oom=False vram=6332MB gpu=22629ms
+  [T1] 4b794509 Sliding_Window_Recent: REUSED from Full_History (tok=1867, sha=c630eefc)
+  [T1] 4b794509 Syntactic_G1G2_Fixed: tok=987 mode=baseline oom=False vram=6137MB gpu=20340ms
+  [T1] 4b794509 Strip_Comments: tok=1519 mode=baseline oom=False vram=6254MB gpu=31347ms
+  [T1] 4b794509 Graph_RePrompt: REUSED from Full_History (tok=1867, sha=c630eefc)
+  [T1] 63a3f3f5 Full_History: tok=1606 mode=passthrough_full oom=False vram=6275MB gpu=26037ms
+  [T1] 63a3f3f5 Sliding_Window_Recent: REUSED from Full_History (tok=1606, sha=9d3cd73d)
+  [T1] 63a3f3f5 Syntactic_G1G2_Fixed: tok=1205 mode=baseline oom=False vram=6187MB gpu=11759ms
+  [T1] 63a3f3f5 Strip_Comments: tok=1216 mode=baseline oom=False vram=6189MB gpu=20959ms
+  [T1] 63a3f3f5 Graph_RePrompt: REUSED from Full_History (tok=1606, sha=9d3cd73d)
+  [T1] 2e3af27e Full_History: tok=2451 mode=passthrough_full oom=False vram=6459MB gpu=17481ms
+  [T1] 2e3af27e Sliding_Window_Recent: REUSED from Full_History (tok=2451, sha=ff3c6240)
+  [T1] 2e3af27e Syntactic_G1G2_Fixed: tok=649 mode=baseline oom=False vram=6064MB gpu=5736ms
+  [T1] 2e3af27e Strip_Comments: tok=1627 mode=baseline oom=False vram=6280MB gpu=13383ms
+  [T1] 2e3af27e Graph_RePrompt: REUSED from Full_History (tok=2451, sha=ff3c6240)
+  [T1] e7243e7b Full_History: tok=2275 mode=passthrough_full oom=False vram=6423MB gpu=46999ms
+  [T1] e7243e7b Sliding_Window_Recent: REUSED from Full_History (tok=2275, sha=e70c0c33)
+  [T1] e7243e7b Syntactic_G1G2_Fixed: tok=763 mode=baseline oom=False vram=6089MB gpu=31875ms
+  [T1] e7243e7b Strip_Comments: tok=1769 mode=baseline oom=False vram=6309MB gpu=39334ms
+  [T1] e7243e7b Graph_RePrompt: REUSED from Full_History (tok=2275, sha=e70c0c33)
+  [T1] c5215b17 Full_History: tok=1863 mode=passthrough_full oom=False vram=6331MB gpu=55676ms
+  [T1] c5215b17 Sliding_Window_Recent: REUSED from Full_History (tok=1863, sha=388a53d1)
+  [T1] c5215b17 Syntactic_G1G2_Fixed: tok=1370 mode=baseline oom=False vram=6221MB gpu=50350ms
+  [T1] c5215b17 Strip_Comments: tok=1628 mode=baseline oom=False vram=6279MB gpu=55391ms
+  [T1] c5215b17 Graph_RePrompt: REUSED from Full_History (tok=1863, sha=388a53d1)
+  [T1] 6a6ad2e1 Full_History: tok=1715 mode=passthrough_full oom=False vram=6298MB gpu=24537ms
+  [T1] 6a6ad2e1 Sliding_Window_Recent: REUSED from Full_History (tok=1715, sha=8431d38e)
+  [T1] 6a6ad2e1 Syntactic_G1G2_Fixed: tok=607 mode=baseline oom=False vram=6055MB gpu=23032ms
+  [T1] 6a6ad2e1 Strip_Comments: tok=1476 mode=baseline oom=False vram=6247MB gpu=21267ms
+  [T1] 6a6ad2e1 Graph_RePrompt: REUSED from Full_History (tok=1715, sha=8431d38e)
+  [T1] d91e2dc7 Full_History: tok=4143 mode=passthrough_full oom=False vram=6833MB gpu=10820ms
+  [T1] d91e2dc7 Sliding_Window_Recent: tok=3189 mode=baseline oom=False vram=6621MB gpu=12307ms
+  [T1] d91e2dc7 Syntactic_G1G2_Fixed: tok=2544 mode=baseline oom=False vram=6480MB gpu=12641ms
+  [T1] d91e2dc7 Strip_Comments: tok=2656 mode=baseline oom=False vram=6503MB gpu=46921ms
+  [T1] d91e2dc7 Graph_RePrompt: tok=2839 mode=graph_reprompt oom=False vram=6543MB gpu=12158ms
+  [T1] 479ba837 Full_History: tok=2856 mode=passthrough_full oom=False vram=6547MB gpu=41400ms
+  [T1] 479ba837 Sliding_Window_Recent: REUSED from Full_History (tok=2856, sha=2010377a)
+  [T1] 479ba837 Syntactic_G1G2_Fixed: tok=1044 mode=baseline oom=False vram=6150MB gpu=44502ms
+  [T1] 479ba837 Strip_Comments: tok=2410 mode=baseline oom=False vram=6449MB gpu=41346ms
+  [T1] 479ba837 Graph_RePrompt: REUSED from Full_History (tok=2856, sha=2010377a)
+  [T1] ad6997b0 Full_History: tok=2853 mode=passthrough_full oom=False vram=6547MB gpu=19616ms
+  [T1] ad6997b0 Sliding_Window_Recent: REUSED from Full_History (tok=2853, sha=4296a463)
+  [T1] ad6997b0 Syntactic_G1G2_Fixed: tok=2077 mode=baseline oom=False vram=6376MB gpu=7417ms
+  [T1] ad6997b0 Strip_Comments: tok=2649 mode=baseline oom=False vram=6502MB gpu=5625ms
+  [T1] ad6997b0 Graph_RePrompt: REUSED from Full_History (tok=2853, sha=4296a463)
+  [T1] 0f6e6bd4 Full_History: tok=3090 mode=passthrough_full oom=False vram=6598MB gpu=22110ms
+  [T1] 0f6e6bd4 Sliding_Window_Recent: REUSED from Full_History (tok=3090, sha=5d2871de)
+  [T1] 0f6e6bd4 Syntactic_G1G2_Fixed: tok=1096 mode=baseline oom=False vram=6163MB gpu=6173ms
+  [T1] 0f6e6bd4 Strip_Comments: tok=2860 mode=baseline oom=False vram=6552MB gpu=3374ms
+  [T1] 0f6e6bd4 Graph_RePrompt: REUSED from Full_History (tok=3090, sha=5d2871de)
+  [T1] 31891b12 Full_History: tok=2798 mode=passthrough_full oom=False vram=6537MB gpu=14369ms
+  [T1] 31891b12 Sliding_Window_Recent: REUSED from Full_History (tok=2798, sha=472cdce4)
+  [T1] 31891b12 Syntactic_G1G2_Fixed: tok=2211 mode=baseline oom=False vram=6406MB gpu=36211ms
+  [T1] 31891b12 Strip_Comments: tok=2304 mode=baseline oom=False vram=6427MB gpu=29380ms
+  [T1] 31891b12 Graph_RePrompt: REUSED from Full_History (tok=2798, sha=472cdce4)
+  [T1] c4ac98e0 Full_History: tok=3317 mode=passthrough_full oom=False vram=6649MB gpu=29329ms
+  [T1] c4ac98e0 Sliding_Window_Recent: tok=3190 mode=baseline oom=False vram=6621MB gpu=30582ms
+  [T1] c4ac98e0 Syntactic_G1G2_Fixed: tok=2119 mode=baseline oom=False vram=6390MB gpu=28160ms
+  [T1] c4ac98e0 Strip_Comments: tok=2748 mode=baseline oom=False vram=6523MB gpu=26397ms
+  [T1] c4ac98e0 Graph_RePrompt: tok=2197 mode=graph_reprompt oom=False vram=6403MB gpu=35757ms
+  [T1] cc9e73fe Full_History: tok=2805 mode=passthrough_full oom=False vram=6537MB gpu=22437ms
+  [T1] cc9e73fe Sliding_Window_Recent: REUSED from Full_History (tok=2805, sha=76ccb0d6)
+  [T1] cc9e73fe Syntactic_G1G2_Fixed: tok=2611 mode=baseline oom=False vram=6495MB gpu=17581ms
+  [T1] cc9e73fe Strip_Comments: tok=2297 mode=baseline oom=False vram=6425MB gpu=11699ms
+  [T1] cc9e73fe Graph_RePrompt: REUSED from Full_History (tok=2805, sha=76ccb0d6)
+  [T1] 744b2318 Full_History: tok=2919 mode=passthrough_full oom=False vram=6561MB gpu=55070ms
+  [T1] 744b2318 Sliding_Window_Recent: REUSED from Full_History (tok=2919, sha=3e8fc79a)
+  [T1] 744b2318 Syntactic_G1G2_Fixed: tok=1267 mode=baseline oom=False vram=6199MB gpu=32596ms
+  [T1] 744b2318 Strip_Comments: tok=2653 mode=baseline oom=False vram=6502MB gpu=54867ms
+  [T1] 744b2318 Graph_RePrompt: REUSED from Full_History (tok=2919, sha=3e8fc79a)
+  [T1] e88fc2fc Full_History: tok=3969 mode=passthrough_full oom=False vram=6796MB gpu=17189ms
+  [T1] e88fc2fc Sliding_Window_Recent: tok=3200 mode=baseline oom=False vram=6622MB gpu=29337ms
+  [T1] e88fc2fc Syntactic_G1G2_Fixed: tok=915 mode=baseline oom=False vram=6123MB gpu=19286ms
+  [T1] e88fc2fc Strip_Comments: tok=3301 mode=baseline oom=False vram=6649MB gpu=10237ms
+  [T1] e88fc2fc Graph_RePrompt: tok=3058 mode=graph_reprompt oom=False vram=6593MB gpu=12155ms
+  [T1] 55948696 Full_History: tok=3866 mode=passthrough_full oom=False vram=6769MB gpu=11157ms
+  [T1] 55948696 Sliding_Window_Recent: tok=1173 mode=baseline oom=False vram=6177MB gpu=13350ms
+  [T1] 55948696 Syntactic_G1G2_Fixed: tok=2751 mode=baseline oom=False vram=6524MB gpu=20362ms
+  [T1] 55948696 Strip_Comments: tok=2811 mode=baseline oom=False vram=6538MB gpu=7157ms
+  [T1] 55948696 Graph_RePrompt: tok=1729 mode=graph_reprompt oom=False vram=6301MB gpu=17894ms
+  [T1] 937198e9 Full_History: tok=2530 mode=passthrough_full oom=False vram=6480MB gpu=44593ms
+  [T1] 937198e9 Sliding_Window_Recent: REUSED from Full_History (tok=2530, sha=0e8f4c88)
+  [T1] 937198e9 Syntactic_G1G2_Fixed: tok=1037 mode=baseline oom=False vram=6149MB gpu=25852ms
+  [T1] 937198e9 Strip_Comments: tok=1656 mode=baseline oom=False vram=6284MB gpu=54341ms
+  [T1] 937198e9 Graph_RePrompt: REUSED from Full_History (tok=2530, sha=0e8f4c88)
+  [T1] 0614128d Full_History: tok=2472 mode=passthrough_full oom=False vram=6463MB gpu=52084ms
+  [T1] 0614128d Sliding_Window_Recent: REUSED from Full_History (tok=2472, sha=1ce02a10)
+  [T1] 0614128d Syntactic_G1G2_Fixed: tok=667 mode=baseline oom=False vram=6068MB gpu=22429ms
+  [T1] 0614128d Strip_Comments: tok=1803 mode=baseline oom=False vram=6319MB gpu=51982ms
+  [T1] 0614128d Graph_RePrompt: REUSED from Full_History (tok=2472, sha=1ce02a10)
+  [T1] bdbaaa52 Full_History: tok=3101 mode=passthrough_full oom=False vram=6600MB gpu=18298ms
+  [T1] bdbaaa52 Sliding_Window_Recent: REUSED from Full_History (tok=3101, sha=bc43f44e)
+  [T1] bdbaaa52 Syntactic_G1G2_Fixed: tok=2728 mode=baseline oom=False vram=6520MB gpu=19159ms
+  [T1] bdbaaa52 Strip_Comments: tok=2228 mode=baseline oom=False vram=6409MB gpu=15802ms
+  [T1] bdbaaa52 Graph_RePrompt: REUSED from Full_History (tok=3101, sha=bc43f44e)
+  [T1] 85e6ceaf Full_History: tok=3952 mode=passthrough_full oom=False vram=6788MB gpu=17867ms
+  [T1] 85e6ceaf Sliding_Window_Recent: tok=3200 mode=baseline oom=False vram=6622MB gpu=17134ms
+  [T1] 85e6ceaf Syntactic_G1G2_Fixed: tok=790 mode=baseline oom=False vram=6095MB gpu=21766ms
+  [T1] 85e6ceaf Strip_Comments: tok=3345 mode=baseline oom=False vram=6654MB gpu=36071ms
+  [T1] 85e6ceaf Graph_RePrompt: tok=3080 mode=graph_reprompt oom=False vram=6596MB gpu=55209ms
+  [T1] f2d2e989 Full_History: tok=3061 mode=passthrough_full oom=False vram=6593MB gpu=19793ms
+  [T1] f2d2e989 Sliding_Window_Recent: REUSED from Full_History (tok=3061, sha=da93c38c)
+  [T1] f2d2e989 Syntactic_G1G2_Fixed: tok=1936 mode=baseline oom=False vram=6345MB gpu=16973ms
+  [T1] f2d2e989 Strip_Comments: tok=2652 mode=baseline oom=False vram=6502MB gpu=47507ms
+  [T1] f2d2e989 Graph_RePrompt: REUSED from Full_History (tok=3061, sha=da93c38c)
+  [T1] 798e0334 Full_History: tok=3206 mode=passthrough_full oom=False vram=6626MB gpu=19060ms
+  [T1] 798e0334 Sliding_Window_Recent: tok=3196 mode=baseline oom=False vram=6622MB gpu=15448ms
+  [T1] 798e0334 Syntactic_G1G2_Fixed: tok=2833 mode=baseline oom=False vram=6542MB gpu=20762ms
+  [T1] 798e0334 Strip_Comments: tok=2071 mode=baseline oom=False vram=6374MB gpu=7164ms
+  [T1] 798e0334 Graph_RePrompt: tok=2812 mode=graph_reprompt oom=False vram=6538MB gpu=20586ms
+  [T1] a427b534 Full_History: tok=2703 mode=passthrough_full oom=False vram=6516MB gpu=7202ms
+  [T1] a427b534 Sliding_Window_Recent: REUSED from Full_History (tok=2703, sha=518f0bd4)
+  [T1] a427b534 Syntactic_G1G2_Fixed: tok=2507 mode=baseline oom=False vram=6471MB gpu=8677ms
+  [T1] a427b534 Strip_Comments: tok=2145 mode=baseline oom=False vram=6393MB gpu=8928ms
+  [T1] a427b534 Graph_RePrompt: REUSED from Full_History (tok=2703, sha=518f0bd4)
+  [T1] 0e0bdcfc Full_History: tok=3031 mode=passthrough_full oom=False vram=6591MB gpu=8377ms
+  [T1] 0e0bdcfc Sliding_Window_Recent: REUSED from Full_History (tok=3031, sha=36c98235)
+  [T1] 0e0bdcfc Syntactic_G1G2_Fixed: tok=1687 mode=baseline oom=False vram=6293MB gpu=8192ms
+  [T1] 0e0bdcfc Strip_Comments: tok=2527 mode=baseline oom=False vram=6480MB gpu=7376ms
+  [T1] 0e0bdcfc Graph_RePrompt: REUSED from Full_History (tok=3031, sha=36c98235)
+  [T1] f89f69bb Full_History: tok=3371 mode=passthrough_full oom=False vram=6661MB gpu=34421ms
+  [T1] f89f69bb Sliding_Window_Recent: tok=3165 mode=baseline oom=False vram=6617MB gpu=19642ms
+  [T1] f89f69bb Syntactic_G1G2_Fixed: tok=2861 mode=baseline oom=False vram=6552MB gpu=25563ms
+  [T1] f89f69bb Strip_Comments: tok=2249 mode=baseline oom=False vram=6416MB gpu=16733ms
+  [T1] f89f69bb Graph_RePrompt: tok=2220 mode=graph_reprompt oom=False vram=6408MB gpu=33148ms
+  [T1] 3cfae0dd Full_History: tok=2599 mode=passthrough_full oom=False vram=6490MB gpu=55033ms
+  [T1] 3cfae0dd Sliding_Window_Recent: REUSED from Full_History (tok=2599, sha=264674e0)
+  [T1] 3cfae0dd Syntactic_G1G2_Fixed: tok=2409 mode=baseline oom=False vram=6449MB gpu=54482ms
+  [T1] 3cfae0dd Strip_Comments: tok=1986 mode=baseline oom=False vram=6358MB gpu=51968ms
+  [T1] 3cfae0dd Graph_RePrompt: REUSED from Full_History (tok=2599, sha=264674e0)
+  [T1] 922b737c Full_History: tok=3176 mode=passthrough_full oom=False vram=6618MB gpu=48465ms
+  [T1] 922b737c Sliding_Window_Recent: REUSED from Full_History (tok=3176, sha=2dea24d7)
+  [T1] 922b737c Syntactic_G1G2_Fixed: tok=2625 mode=baseline oom=False vram=6499MB gpu=20241ms
+  [T1] 922b737c Strip_Comments: tok=2539 mode=baseline oom=False vram=6480MB gpu=12754ms
+  [T1] 922b737c Graph_RePrompt: REUSED from Full_History (tok=3176, sha=2dea24d7)
+  [T1] d0724e69 Full_History: tok=3891 mode=passthrough_full oom=False vram=6778MB gpu=21040ms
+  [T1] d0724e69 Sliding_Window_Recent: tok=3191 mode=baseline oom=False vram=6621MB gpu=22655ms
+  [T1] d0724e69 Syntactic_G1G2_Fixed: tok=2029 mode=baseline oom=False vram=6368MB gpu=19330ms
+  [T1] d0724e69 Strip_Comments: tok=3448 mode=baseline oom=False vram=6678MB gpu=18465ms
+  [T1] d0724e69 Graph_RePrompt: tok=3191 mode=graph_reprompt oom=False vram=6621MB gpu=38143ms
+  [T1] 8e1a276f Full_History: tok=3120 mode=passthrough_full oom=False vram=6610MB gpu=55426ms
+  [T1] 8e1a276f Sliding_Window_Recent: REUSED from Full_History (tok=3120, sha=70a78204)
+  [T1] 8e1a276f Syntactic_G1G2_Fixed: tok=1956 mode=baseline oom=False vram=6352MB gpu=54811ms
+  [T1] 8e1a276f Strip_Comments: tok=2661 mode=baseline oom=False vram=6504MB gpu=47998ms
+  [T1] 8e1a276f Graph_RePrompt: REUSED from Full_History (tok=3120, sha=70a78204)
+  [T1] 4dc03770 Full_History: tok=3061 mode=passthrough_full oom=False vram=6593MB gpu=31625ms
+  [T1] 4dc03770 Sliding_Window_Recent: REUSED from Full_History (tok=3061, sha=934174c3)
+  [T1] 4dc03770 Syntactic_G1G2_Fixed: tok=1517 mode=baseline oom=False vram=6253MB gpu=12842ms
+  [T1] 4dc03770 Strip_Comments: tok=2704 mode=baseline oom=False vram=6518MB gpu=40511ms
+  [T1] 4dc03770 Graph_RePrompt: REUSED from Full_History (tok=3061, sha=934174c3)
+  [T1] 90d9fe16 Full_History: tok=2653 mode=passthrough_full oom=False vram=6502MB gpu=54955ms
+  [T1] 90d9fe16 Sliding_Window_Recent: REUSED from Full_History (tok=2653, sha=1c8398a2)
+  [T1] 90d9fe16 Syntactic_G1G2_Fixed: tok=2403 mode=baseline oom=False vram=6448MB gpu=29872ms
+  [T1] 90d9fe16 Strip_Comments: tok=1807 mode=baseline oom=False vram=6320MB gpu=54700ms
+  [T1] 90d9fe16 Graph_RePrompt: REUSED from Full_History (tok=2653, sha=1c8398a2)
+  [T1] e0e71d23 Full_History: tok=2519 mode=passthrough_full oom=False vram=6479MB gpu=36902ms
+  [T1] e0e71d23 Sliding_Window_Recent: REUSED from Full_History (tok=2519, sha=a7ba3160)
+  [T1] e0e71d23 Syntactic_G1G2_Fixed: tok=554 mode=baseline oom=False vram=6045MB gpu=12029ms
+  [T1] e0e71d23 Strip_Comments: tok=2288 mode=baseline oom=False vram=6424MB gpu=8102ms
+  [T1] e0e71d23 Graph_RePrompt: REUSED from Full_History (tok=2519, sha=a7ba3160)
+  [T1] 01b25a0f Full_History: tok=2818 mode=passthrough_full oom=False vram=6538MB gpu=51740ms
+  [T1] 01b25a0f Sliding_Window_Recent: REUSED from Full_History (tok=2818, sha=261268ab)
+  [T1] 01b25a0f Syntactic_G1G2_Fixed: tok=2410 mode=baseline oom=False vram=6449MB gpu=38780ms
+  [T1] 01b25a0f Strip_Comments: tok=2572 mode=baseline oom=False vram=6485MB gpu=31306ms
+  [T1] 01b25a0f Graph_RePrompt: REUSED from Full_History (tok=2818, sha=261268ab)
+  [T1] f3daa498 Full_History: tok=2912 mode=passthrough_full oom=False vram=6560MB gpu=55102ms
+  [T1] f3daa498 Sliding_Window_Recent: REUSED from Full_History (tok=2912, sha=fb7d5475)
+  [T1] f3daa498 Syntactic_G1G2_Fixed: tok=1100 mode=baseline oom=False vram=6163MB gpu=15803ms
+  [T1] f3daa498 Strip_Comments: tok=2317 mode=baseline oom=False vram=6429MB gpu=54049ms
+  [T1] f3daa498 Graph_RePrompt: REUSED from Full_History (tok=2912, sha=fb7d5475)
+  [T1] 7ccd3ad3 Full_History: tok=2935 mode=passthrough_full oom=False vram=6564MB gpu=52525ms
+  [T1] 7ccd3ad3 Sliding_Window_Recent: REUSED from Full_History (tok=2935, sha=880312e6)
+  [T1] 7ccd3ad3 Syntactic_G1G2_Fixed: tok=1322 mode=baseline oom=False vram=6210MB gpu=35290ms
+  [T1] 7ccd3ad3 Strip_Comments: tok=2209 mode=baseline oom=False vram=6406MB gpu=32103ms
+  [T1] 7ccd3ad3 Graph_RePrompt: REUSED from Full_History (tok=2935, sha=880312e6)
+  [T1] 092b18d9 Full_History: tok=3154 mode=passthrough_full oom=False vram=6616MB gpu=24491ms
+  [T1] 092b18d9 Sliding_Window_Recent: REUSED from Full_History (tok=3154, sha=aa5b9e7c)
+  [T1] 092b18d9 Syntactic_G1G2_Fixed: tok=2841 mode=baseline oom=False vram=6543MB gpu=25793ms
+  [T1] 092b18d9 Strip_Comments: tok=2311 mode=baseline oom=False vram=6427MB gpu=24491ms
+  [T1] 092b18d9 Graph_RePrompt: REUSED from Full_History (tok=3154, sha=aa5b9e7c)
+  [T1] 03c42179 Full_History: tok=4105 mode=passthrough_full oom=False vram=6820MB gpu=18523ms
+  [T1] 03c42179 Sliding_Window_Recent: tok=3199 mode=baseline oom=False vram=6622MB gpu=30345ms
+  [T1] 03c42179 Syntactic_G1G2_Fixed: tok=571 mode=baseline oom=False vram=6048MB gpu=6503ms
+  [T1] 03c42179 Strip_Comments: tok=3518 mode=baseline oom=False vram=6692MB gpu=17615ms
+  [T1] 03c42179 Graph_RePrompt: tok=3115 mode=graph_reprompt oom=False vram=6604MB gpu=56082ms
+  [T1] 5e2d5e79 Full_History: tok=4930 mode=passthrough_full oom=False vram=7013MB gpu=13970ms
+  [T1] 5e2d5e79 Sliding_Window_Recent: tok=3192 mode=baseline oom=False vram=6621MB gpu=26632ms
+  [T1] 5e2d5e79 Syntactic_G1G2_Fixed: tok=3052 mode=baseline oom=False vram=6593MB gpu=12309ms
+  [T1] 5e2d5e79 Strip_Comments: tok=3663 mode=baseline oom=False vram=6727MB gpu=12600ms
+  [T1] 5e2d5e79 Graph_RePrompt: tok=3189 mode=graph_reprompt oom=False vram=6621MB gpu=11238ms
+  [T1] 13bcf9fb Full_History: tok=6395 mode=passthrough_full oom=True vram=7339MB gpu=4078ms
+  [T1] 13bcf9fb Sliding_Window_Recent: tok=3197 mode=baseline oom=False vram=6622MB gpu=55244ms
+  [T1] 13bcf9fb Syntactic_G1G2_Fixed: tok=2666 mode=baseline oom=False vram=6505MB gpu=42462ms
+  [T1] 13bcf9fb Strip_Comments: tok=5668 mode=baseline oom=False vram=7185MB gpu=51075ms
+  [T1] 13bcf9fb Graph_RePrompt: tok=2855 mode=graph_reprompt oom=False vram=6547MB gpu=55009ms
+  [T1] b2caa51c Full_History: tok=4868 mode=passthrough_full oom=False vram=6993MB gpu=56042ms
+  [T1] b2caa51c Sliding_Window_Recent: tok=1507 mode=baseline oom=False vram=6251MB gpu=54312ms
+  [T1] b2caa51c Syntactic_G1G2_Fixed: tok=3401 mode=baseline oom=False vram=6671MB gpu=27189ms
+  [T1] b2caa51c Strip_Comments: tok=3708 mode=baseline oom=False vram=6735MB gpu=38907ms
+  [T1] b2caa51c Graph_RePrompt: tok=2698 mode=graph_reprompt oom=False vram=6515MB gpu=54610ms
+  [T1] c7bcb421 Full_History: tok=8353 mode=passthrough_full oom=True vram=7447MB gpu=5683ms
+  [T1] c7bcb421 Sliding_Window_Recent: tok=3197 mode=baseline oom=False vram=6622MB gpu=15487ms
+  [T1] c7bcb421 Syntactic_G1G2_Fixed: tok=4396 mode=baseline oom=False vram=6891MB gpu=46058ms
+  [T1] c7bcb421 Strip_Comments: tok=6599 mode=baseline oom=True vram=7390MB gpu=6574ms
+  [T1] c7bcb421 Graph_RePrompt: tok=3121 mode=graph_reprompt oom=False vram=6610MB gpu=44347ms
+  [T1] 84f3afc5 Full_History: tok=6118 mode=passthrough_full oom=False vram=7301MB gpu=19690ms
+  [T1] 84f3afc5 Sliding_Window_Recent: tok=3193 mode=baseline oom=False vram=6621MB gpu=18414ms
+  [T1] 84f3afc5 Syntactic_G1G2_Fixed: tok=978 mode=baseline oom=False vram=6136MB gpu=24905ms
+  [T1] 84f3afc5 Strip_Comments: tok=5737 mode=baseline oom=False vram=7204MB gpu=27508ms
+  [T1] 84f3afc5 Graph_RePrompt: tok=1122 mode=graph_reprompt oom=False vram=6167MB gpu=20553ms
+  [T1] 737f112a Full_History: tok=4223 mode=passthrough_full oom=False vram=6847MB gpu=36499ms
+  [T1] 737f112a Sliding_Window_Recent: tok=3193 mode=baseline oom=False vram=6621MB gpu=27706ms
+  [T1] 737f112a Syntactic_G1G2_Fixed: tok=2296 mode=baseline oom=False vram=6425MB gpu=28763ms
+  [T1] 737f112a Strip_Comments: tok=3323 mode=baseline oom=False vram=6650MB gpu=30909ms
+  [T1] 737f112a Graph_RePrompt: tok=2892 mode=graph_reprompt oom=False vram=6558MB gpu=26422ms
+  [T1] c860406e Full_History: tok=5720 mode=passthrough_full oom=False vram=7200MB gpu=56865ms
+  [T1] c860406e Sliding_Window_Recent: tok=674 mode=baseline oom=False vram=6069MB gpu=53691ms
+  [T1] c860406e Syntactic_G1G2_Fixed: tok=5490 mode=baseline oom=False vram=7144MB gpu=46326ms
+  [T1] c860406e Strip_Comments: tok=3903 mode=baseline oom=False vram=6779MB gpu=55246ms
+  [T1] c860406e Graph_RePrompt: tok=3184 mode=graph_reprompt oom=False vram=6620MB gpu=54908ms
+  [T1] 32fa2106 Full_History: tok=5082 mode=passthrough_full oom=False vram=7051MB gpu=22538ms
+  [T1] 32fa2106 Sliding_Window_Recent: tok=3164 mode=baseline oom=False vram=6617MB gpu=26073ms
+  [T1] 32fa2106 Syntactic_G1G2_Fixed: tok=4136 mode=baseline oom=False vram=6827MB gpu=15166ms
+  [T1] 32fa2106 Strip_Comments: tok=4205 mode=baseline oom=False vram=6843MB gpu=26823ms
+  [T1] 32fa2106 Graph_RePrompt: tok=2779 mode=graph_reprompt oom=False vram=6535MB gpu=16686ms
+  [T1] eef2899b Full_History: tok=4844 mode=passthrough_full oom=False vram=6991MB gpu=44157ms
+  [T1] eef2899b Sliding_Window_Recent: tok=266 mode=baseline oom=False vram=5979MB gpu=53971ms
+  [T1] eef2899b Syntactic_G1G2_Fixed: tok=3767 mode=baseline oom=False vram=6747MB gpu=42597ms
+  [T1] eef2899b Strip_Comments: tok=3642 mode=baseline oom=False vram=6722MB gpu=55188ms
+  [T1] eef2899b Graph_RePrompt: tok=1873 mode=graph_reprompt oom=False vram=6335MB gpu=38127ms
+  [T1] 17cb24ed Full_History: tok=4445 mode=passthrough_full oom=False vram=6898MB gpu=28877ms
+  [T1] 17cb24ed Sliding_Window_Recent: tok=3164 mode=baseline oom=False vram=6617MB gpu=20406ms
+  [T1] 17cb24ed Syntactic_G1G2_Fixed: tok=2508 mode=baseline oom=False vram=6471MB gpu=24981ms
+  [T1] 17cb24ed Strip_Comments: tok=4265 mode=baseline oom=False vram=6856MB gpu=26442ms
+  [T1] 17cb24ed Graph_RePrompt: tok=2727 mode=graph_reprompt oom=False vram=6520MB gpu=19724ms
+  [T1] 6e65626a Full_History: tok=4783 mode=passthrough_full oom=False vram=6971MB gpu=31595ms
+  [T1] 6e65626a Sliding_Window_Recent: tok=3175 mode=baseline oom=False vram=6618MB gpu=26364ms
+  [T1] 6e65626a Syntactic_G1G2_Fixed: tok=2243 mode=baseline oom=False vram=6414MB gpu=33245ms
+  [T1] 6e65626a Strip_Comments: tok=3966 mode=baseline oom=False vram=6790MB gpu=17392ms
+  [T1] 6e65626a Graph_RePrompt: tok=2855 mode=graph_reprompt oom=False vram=6547MB gpu=15192ms
+  [T1] 768ce109 Full_History: tok=4980 mode=passthrough_full oom=False vram=7020MB gpu=15790ms
+  [T1] 768ce109 Sliding_Window_Recent: tok=3196 mode=baseline oom=False vram=6622MB gpu=17649ms
+  [T1] 768ce109 Syntactic_G1G2_Fixed: tok=3237 mode=baseline oom=False vram=6631MB gpu=15189ms
+  [T1] 768ce109 Strip_Comments: tok=4198 mode=baseline oom=False vram=6842MB gpu=13821ms
+  [T1] 768ce109 Graph_RePrompt: tok=3193 mode=graph_reprompt oom=False vram=6621MB gpu=17642ms
+  [T1] 54c5f104 Full_History: tok=4421 mode=passthrough_full oom=False vram=6896MB gpu=55729ms
+  [T1] 54c5f104 Sliding_Window_Recent: tok=3190 mode=baseline oom=False vram=6621MB gpu=55015ms
+  [T1] 54c5f104 Syntactic_G1G2_Fixed: tok=535 mode=baseline oom=False vram=6040MB gpu=7893ms
+  [T1] 54c5f104 Strip_Comments: tok=4101 mode=baseline oom=False vram=6819MB gpu=55551ms
+  [T1] 54c5f104 Graph_RePrompt: tok=3110 mode=graph_reprompt oom=False vram=6603MB gpu=47982ms
+  [T1] 6077fa7f Full_History: tok=5635 mode=passthrough_full oom=False vram=7177MB gpu=56426ms
+  [T1] 6077fa7f Sliding_Window_Recent: tok=761 mode=baseline oom=False vram=6089MB gpu=53958ms
+  [T1] 6077fa7f Syntactic_G1G2_Fixed: tok=3392 mode=baseline oom=False vram=6666MB gpu=36627ms
+  [T1] 6077fa7f Strip_Comments: tok=4762 mode=baseline oom=False vram=6967MB gpu=55724ms
+  [T1] 6077fa7f Graph_RePrompt: tok=1781 mode=graph_reprompt oom=False vram=6312MB gpu=54313ms
+  [T1] 49cbc1ea Full_History: tok=4460 mode=passthrough_full oom=False vram=6900MB gpu=25732ms
+  [T1] 49cbc1ea Sliding_Window_Recent: tok=3191 mode=baseline oom=False vram=6621MB gpu=43928ms
+  [T1] 49cbc1ea Syntactic_G1G2_Fixed: tok=4128 mode=baseline oom=False vram=6825MB gpu=39857ms
+  [T1] 49cbc1ea Strip_Comments: tok=4060 mode=baseline oom=False vram=6817MB gpu=16290ms
+  [T1] 49cbc1ea Graph_RePrompt: tok=3001 mode=graph_reprompt oom=False vram=6578MB gpu=33253ms
+  [T1] e097b60f Full_History: tok=4628 mode=passthrough_full oom=False vram=6936MB gpu=23456ms
+  [T1] e097b60f Sliding_Window_Recent: tok=3191 mode=baseline oom=False vram=6621MB gpu=16059ms
+  [T1] e097b60f Syntactic_G1G2_Fixed: tok=3822 mode=baseline oom=False vram=6761MB gpu=26282ms
+  [T1] e097b60f Strip_Comments: tok=4054 mode=baseline oom=False vram=6811MB gpu=30000ms
+  [T1] e097b60f Graph_RePrompt: tok=1574 mode=graph_reprompt oom=False vram=6267MB gpu=17612ms
+  [T1] c38ab723 Full_History: tok=5565 mode=passthrough_full oom=False vram=7160MB gpu=13759ms
+  [T1] c38ab723 Sliding_Window_Recent: tok=780 mode=baseline oom=False vram=6094MB gpu=23221ms
+  [T1] c38ab723 Syntactic_G1G2_Fixed: tok=5565 mode=baseline oom=False vram=7160MB gpu=14517ms
+  [T1] c38ab723 Strip_Comments: tok=1011 mode=baseline oom=False vram=6142MB gpu=2545ms
+  [T1] c38ab723 Graph_RePrompt: tok=2798 mode=graph_reprompt oom=False vram=6537MB gpu=13093ms
+  [T1] 341a4a84 Full_History: tok=6613 mode=passthrough_full oom=True vram=7392MB gpu=10778ms
+  [T1] 341a4a84 Sliding_Window_Recent: tok=3198 mode=baseline oom=False vram=6622MB gpu=50701ms
+  [T1] 341a4a84 Syntactic_G1G2_Fixed: tok=1186 mode=baseline oom=False vram=6181MB gpu=9849ms
+  [T1] 341a4a84 Strip_Comments: tok=6168 mode=baseline oom=False vram=7306MB gpu=43282ms
+  [T1] 341a4a84 Graph_RePrompt: tok=1878 mode=graph_reprompt oom=False vram=6335MB gpu=35374ms
+  [T1] bc479a28 Full_History: tok=4424 mode=passthrough_full oom=False vram=6898MB gpu=52383ms
+  [T1] bc479a28 Sliding_Window_Recent: tok=3194 mode=baseline oom=False vram=6621MB gpu=52291ms
+  [T1] bc479a28 Syntactic_G1G2_Fixed: tok=2451 mode=baseline oom=False vram=6459MB gpu=47824ms
+  [T1] bc479a28 Strip_Comments: tok=3409 mode=baseline oom=False vram=6671MB gpu=13176ms
+  [T1] bc479a28 Graph_RePrompt: tok=2527 mode=graph_reprompt oom=False vram=6480MB gpu=54393ms
+  [T1] dade72ea Full_History: tok=7064 mode=passthrough_full oom=True vram=7390MB gpu=7441ms
+  [T1] dade72ea Sliding_Window_Recent: tok=3192 mode=baseline oom=False vram=6621MB gpu=21754ms
+  [T1] dade72ea Syntactic_G1G2_Fixed: tok=2029 mode=baseline oom=False vram=6368MB gpu=10809ms
+  [T1] dade72ea Strip_Comments: tok=2310 mode=baseline oom=False vram=6427MB gpu=7095ms
+  [T1] dade72ea Graph_RePrompt: tok=1097 mode=graph_reprompt oom=False vram=6163MB gpu=11913ms
+  [T1] 7115cdfd Full_History: tok=6246 mode=passthrough_full oom=True vram=7303MB gpu=8536ms
+  [T1] 7115cdfd Sliding_Window_Recent: tok=3182 mode=baseline oom=False vram=6619MB gpu=59913ms
+  [T1] 7115cdfd Syntactic_G1G2_Fixed: tok=1675 mode=baseline oom=False vram=6288MB gpu=10860ms
+  [T1] 7115cdfd Strip_Comments: tok=6061 mode=baseline oom=False vram=7281MB gpu=59059ms
+  [T1] 7115cdfd Graph_RePrompt: tok=3008 mode=graph_reprompt oom=False vram=6579MB gpu=55809ms
+  [T1] 2d075868 Full_History: tok=5470 mode=passthrough_full oom=False vram=7140MB gpu=27236ms
+  [T1] 2d075868 Sliding_Window_Recent: tok=3170 mode=baseline oom=False vram=6618MB gpu=27402ms
+  [T1] 2d075868 Syntactic_G1G2_Fixed: tok=2405 mode=baseline oom=False vram=6448MB gpu=34044ms
+  [T1] 2d075868 Strip_Comments: tok=4718 mode=baseline oom=False vram=6957MB gpu=20442ms
+  [T1] 2d075868 Graph_RePrompt: tok=3097 mode=graph_reprompt oom=False vram=6600MB gpu=25683ms
+  [T1] 032404bd Full_History: tok=4192 mode=passthrough_full oom=False vram=6841MB gpu=53204ms
+  [T1] 032404bd Sliding_Window_Recent: tok=3192 mode=baseline oom=False vram=6621MB gpu=51508ms
+  [T1] 032404bd Syntactic_G1G2_Fixed: tok=1309 mode=baseline oom=False vram=6207MB gpu=28867ms
+  [T1] 032404bd Strip_Comments: tok=3902 mode=baseline oom=False vram=6779MB gpu=56323ms
+  [T1] 032404bd Graph_RePrompt: tok=2624 mode=graph_reprompt oom=False vram=6497MB gpu=55641ms
+  [T1] 3f1b76d4 Full_History: tok=4688 mode=passthrough_full oom=False vram=6952MB gpu=57385ms
+  [T1] 3f1b76d4 Sliding_Window_Recent: tok=346 mode=baseline oom=False vram=5995MB gpu=45581ms
+  [T1] 3f1b76d4 Syntactic_G1G2_Fixed: tok=3626 mode=baseline oom=False vram=6718MB gpu=20536ms
+  [T1] 3f1b76d4 Strip_Comments: tok=3448 mode=baseline oom=False vram=6678MB gpu=56019ms
+  [T1] 3f1b76d4 Graph_RePrompt: tok=2116 mode=graph_reprompt oom=False vram=6390MB gpu=46191ms
+  [T1] ebb71a50 Full_History: tok=4135 mode=passthrough_full oom=False vram=6826MB gpu=5196ms
+  [T1] ebb71a50 Sliding_Window_Recent: tok=3177 mode=baseline oom=False vram=6619MB gpu=18206ms
+  [T1] ebb71a50 Syntactic_G1G2_Fixed: tok=3188 mode=baseline oom=False vram=6620MB gpu=17980ms
+  [T1] ebb71a50 Strip_Comments: tok=3530 mode=baseline oom=False vram=6697MB gpu=18274ms
+  [T1] ebb71a50 Graph_RePrompt: tok=3175 mode=graph_reprompt oom=False vram=6618MB gpu=5489ms
+  [T1] 18cfe28d Full_History: tok=4879 mode=passthrough_full oom=False vram=6995MB gpu=31138ms
+  [T1] 18cfe28d Sliding_Window_Recent: tok=3199 mode=baseline oom=False vram=6622MB gpu=32158ms
+  [T1] 18cfe28d Syntactic_G1G2_Fixed: tok=4074 mode=baseline oom=False vram=6817MB gpu=30836ms
+  [T1] 18cfe28d Strip_Comments: tok=3906 mode=baseline oom=False vram=6782MB gpu=23479ms
+  [T1] 18cfe28d Graph_RePrompt: tok=3084 mode=graph_reprompt oom=False vram=6597MB gpu=30914ms
+  [T1] ed0b9480 Full_History: tok=4570 mode=passthrough_full oom=False vram=6931MB gpu=37343ms
+  [T1] ed0b9480 Sliding_Window_Recent: tok=452 mode=baseline oom=False vram=6019MB gpu=48235ms
+  [T1] ed0b9480 Syntactic_G1G2_Fixed: tok=3562 mode=baseline oom=False vram=6706MB gpu=52241ms
+  [T1] ed0b9480 Strip_Comments: tok=3948 mode=baseline oom=False vram=6788MB gpu=48483ms
+  [T1] ed0b9480 Graph_RePrompt: tok=1612 mode=graph_reprompt oom=False vram=6276MB gpu=48321ms
+  [T1] 71cdc4b3 Full_History: tok=4543 mode=passthrough_full oom=False vram=6917MB gpu=16396ms
+  [T1] 71cdc4b3 Sliding_Window_Recent: tok=3200 mode=baseline oom=False vram=6622MB gpu=14442ms
+  [T1] 71cdc4b3 Syntactic_G1G2_Fixed: tok=3869 mode=baseline oom=False vram=6769MB gpu=13116ms
+  [T1] 71cdc4b3 Strip_Comments: tok=3338 mode=baseline oom=False vram=6652MB gpu=10421ms
+  [T1] 71cdc4b3 Graph_RePrompt: tok=3106 mode=graph_reprompt oom=False vram=6602MB gpu=12062ms
+  [T1] 88198abe Full_History: tok=4647 mode=passthrough_full oom=False vram=6940MB gpu=54595ms
+  [T1] 88198abe Sliding_Window_Recent: tok=3194 mode=baseline oom=False vram=6621MB gpu=33791ms
+  [T1] 88198abe Syntactic_G1G2_Fixed: tok=4027 mode=baseline oom=False vram=6803MB gpu=31567ms
+  [T1] 88198abe Strip_Comments: tok=4202 mode=baseline oom=False vram=6843MB gpu=56018ms
+  [T1] 88198abe Graph_RePrompt: tok=3113 mode=graph_reprompt oom=False vram=6604MB gpu=55412ms
+  [T1] 6d7d0a60 Full_History: tok=4243 mode=passthrough_full oom=False vram=6855MB gpu=4569ms
+  [T1] 6d7d0a60 Sliding_Window_Recent: tok=3199 mode=baseline oom=False vram=6622MB gpu=8508ms
+  [T1] 6d7d0a60 Syntactic_G1G2_Fixed: tok=2523 mode=baseline oom=False vram=6479MB gpu=3785ms
+  [T1] 6d7d0a60 Strip_Comments: tok=4069 mode=baseline oom=False vram=6817MB gpu=3285ms
+  [T1] 6d7d0a60 Graph_RePrompt: tok=3120 mode=graph_reprompt oom=False vram=6610MB gpu=1535ms
+  [T1] 7f97f493 Full_History: tok=12050 mode=passthrough_full oom=True vram=7228MB gpu=1498ms
+  [T1] 7f97f493 Sliding_Window_Recent: tok=3181 mode=baseline oom=False vram=6619MB gpu=10481ms
+  [T1] 7f97f493 Syntactic_G1G2_Fixed: tok=4674 mode=baseline oom=False vram=6951MB gpu=25604ms
+  [T1] 7f97f493 Strip_Comments: tok=10614 mode=baseline oom=True vram=7184MB gpu=3302ms
+  [T1] 7f97f493 Graph_RePrompt: tok=2230 mode=graph_reprompt oom=False vram=6410MB gpu=30487ms
+  [T1] 178c7166 Full_History: tok=5163 mode=passthrough_full oom=False vram=7063MB gpu=43084ms
+  [T1] 178c7166 Sliding_Window_Recent: tok=3191 mode=baseline oom=False vram=6621MB gpu=45946ms
+  [T1] 178c7166 Syntactic_G1G2_Fixed: tok=3970 mode=baseline oom=False vram=6796MB gpu=14188ms
+  [T1] 178c7166 Strip_Comments: tok=4575 mode=baseline oom=False vram=6931MB gpu=51942ms
+  [T1] 178c7166 Graph_RePrompt: tok=3196 mode=graph_reprompt oom=False vram=6622MB gpu=50434ms
+  [T1] e06c99ff Full_History: tok=16120 mode=passthrough_full oom=True vram=7393MB gpu=1911ms
+  [T1] e06c99ff Sliding_Window_Recent: tok=3197 mode=baseline oom=False vram=6622MB gpu=45419ms
+  [T1] e06c99ff Syntactic_G1G2_Fixed: tok=3781 mode=baseline oom=False vram=6752MB gpu=27833ms
+  [T1] e06c99ff Strip_Comments: tok=15316 mode=baseline oom=True vram=7315MB gpu=1785ms
+  [T1] e06c99ff Graph_RePrompt: tok=2837 mode=graph_reprompt oom=False vram=6543MB gpu=55142ms
+  [T1] 6c504120 Full_History: tok=6205 mode=passthrough_full oom=False vram=7321MB gpu=20461ms
+  [T1] 6c504120 Sliding_Window_Recent: tok=3193 mode=baseline oom=False vram=6621MB gpu=21823ms
+  [T1] 6c504120 Syntactic_G1G2_Fixed: tok=2240 mode=baseline oom=False vram=6412MB gpu=12554ms
+  [T1] 6c504120 Strip_Comments: tok=5460 mode=baseline oom=False vram=7139MB gpu=21043ms
+  [T1] 6c504120 Graph_RePrompt: tok=3186 mode=graph_reprompt oom=False vram=6620MB gpu=19297ms
+  [T1] 9c5c9010 Full_History: tok=6377 mode=passthrough_full oom=True vram=7337MB gpu=5048ms
+  [T1] 9c5c9010 Sliding_Window_Recent: tok=3190 mode=baseline oom=False vram=6621MB gpu=22241ms
+  [T1] 9c5c9010 Syntactic_G1G2_Fixed: tok=2564 mode=baseline oom=False vram=6484MB gpu=12117ms
+  [T1] 9c5c9010 Strip_Comments: tok=5357 mode=baseline oom=False vram=7114MB gpu=22034ms
+  [T1] 9c5c9010 Graph_RePrompt: tok=2494 mode=graph_reprompt oom=False vram=6467MB gpu=28076ms
+  [T1] f6961950 Full_History: tok=4551 mode=passthrough_full oom=False vram=6922MB gpu=45692ms
+  [T1] f6961950 Sliding_Window_Recent: tok=3180 mode=baseline oom=False vram=6619MB gpu=43452ms
+  [T1] f6961950 Syntactic_G1G2_Fixed: tok=4544 mode=baseline oom=False vram=6917MB gpu=43478ms
+  [T1] f6961950 Strip_Comments: tok=3832 mode=baseline oom=False vram=6762MB gpu=48570ms
+  [T1] f6961950 Graph_RePrompt: tok=3194 mode=graph_reprompt oom=False vram=6621MB gpu=41801ms
+  [T1] 290688da Full_History: tok=4647 mode=passthrough_full oom=False vram=6940MB gpu=52582ms
+  [T1] 290688da Sliding_Window_Recent: tok=3190 mode=baseline oom=False vram=6621MB gpu=55281ms
+  [T1] 290688da Syntactic_G1G2_Fixed: tok=2713 mode=baseline oom=False vram=6518MB gpu=55074ms
+  [T1] 290688da Strip_Comments: tok=4647 mode=baseline oom=False vram=6940MB gpu=52440ms
+  [T1] 290688da Graph_RePrompt: tok=1831 mode=graph_reprompt oom=False vram=6323MB gpu=54827ms
+  [T1] 73834de8 Full_History: tok=4444 mode=passthrough_full oom=False vram=6898MB gpu=55993ms
+  [T1] 73834de8 Sliding_Window_Recent: tok=680 mode=baseline oom=False vram=6072MB gpu=52057ms
+  [T1] 73834de8 Syntactic_G1G2_Fixed: tok=3953 mode=baseline oom=False vram=6788MB gpu=42166ms
+  [T1] 73834de8 Strip_Comments: tok=3445 mode=baseline oom=False vram=6676MB gpu=55273ms
+  [T1] 73834de8 Graph_RePrompt: tok=2305 mode=graph_reprompt oom=False vram=6426MB gpu=54908ms
+  [T1] 8490f218 Full_History: tok=26809 mode=passthrough_full oom=True vram=7297MB gpu=427ms
+  [T1] 8490f218 Sliding_Window_Recent: tok=378 mode=baseline oom=False vram=6002MB gpu=54267ms
+  [T1] 8490f218 Syntactic_G1G2_Fixed: tok=25840 mode=baseline oom=True vram=7246MB gpu=597ms
+  [T1] 8490f218 Strip_Comments: tok=22141 mode=baseline oom=True vram=7056MB gpu=272ms
+  [T1] 8490f218 Graph_RePrompt: tok=644 mode=graph_reprompt oom=False vram=6063MB gpu=48407ms
+  [T1] proofnet Full_History: tok=242 mode=passthrough_full oom=False vram=5970MB gpu=54763ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=242, sha=42cd39c2)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=242 mode=baseline oom=False vram=5970MB gpu=54591ms
+  [T1] proofnet Strip_Comments: tok=242 mode=baseline oom=False vram=5970MB gpu=54534ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=242, sha=42cd39c2)
+  [T1] proofnet Full_History: tok=222 mode=passthrough_full oom=False vram=5965MB gpu=54438ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=222, sha=c7e3a2e0)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=222 mode=baseline oom=False vram=5965MB gpu=54747ms
+  [T1] proofnet Strip_Comments: tok=222 mode=baseline oom=False vram=5965MB gpu=54341ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=222, sha=c7e3a2e0)
+  [T1] proofnet Full_History: tok=238 mode=passthrough_full oom=False vram=5969MB gpu=54283ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=238, sha=dcfdb950)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=238 mode=baseline oom=False vram=5969MB gpu=54235ms
+  [T1] proofnet Strip_Comments: tok=238 mode=baseline oom=False vram=5969MB gpu=54212ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=238, sha=dcfdb950)
+  [T1] proofnet Full_History: tok=164 mode=passthrough_full oom=False vram=5954MB gpu=54286ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=164, sha=bf683e9d)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=164 mode=baseline oom=False vram=5954MB gpu=54274ms
+  [T1] proofnet Strip_Comments: tok=164 mode=baseline oom=False vram=5954MB gpu=54238ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=164, sha=bf683e9d)
+  [T1] proofnet Full_History: tok=368 mode=passthrough_full oom=False vram=6000MB gpu=43371ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=368, sha=2c5daa37)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=368 mode=baseline oom=False vram=6000MB gpu=43384ms
+  [T1] proofnet Strip_Comments: tok=368 mode=baseline oom=False vram=6000MB gpu=43426ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=368, sha=2c5daa37)
+  [T1] proofnet Full_History: tok=216 mode=passthrough_full oom=False vram=5964MB gpu=48533ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=216, sha=7f33d497)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=216 mode=baseline oom=False vram=5964MB gpu=48639ms
+  [T1] proofnet Strip_Comments: tok=216 mode=baseline oom=False vram=5964MB gpu=48617ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=216, sha=7f33d497)
+  [T1] proofnet Full_History: tok=204 mode=passthrough_full oom=False vram=5962MB gpu=54175ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=204, sha=080012d9)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=204 mode=baseline oom=False vram=5962MB gpu=54251ms
+  [T1] proofnet Strip_Comments: tok=204 mode=baseline oom=False vram=5962MB gpu=54356ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=204, sha=080012d9)
+  [T1] proofnet Full_History: tok=366 mode=passthrough_full oom=False vram=6000MB gpu=53333ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=366, sha=33b353c1)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=366 mode=baseline oom=False vram=6000MB gpu=53377ms
+  [T1] proofnet Strip_Comments: tok=366 mode=baseline oom=False vram=6000MB gpu=53635ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=366, sha=33b353c1)
+  [T1] proofnet Full_History: tok=156 mode=passthrough_full oom=False vram=5951MB gpu=35916ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=156, sha=39e5ee86)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=156 mode=baseline oom=False vram=5951MB gpu=35978ms
+  [T1] proofnet Strip_Comments: tok=156 mode=baseline oom=False vram=5951MB gpu=36047ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=156, sha=39e5ee86)
+  [T1] proofnet Full_History: tok=194 mode=passthrough_full oom=False vram=5960MB gpu=48892ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=194, sha=62b0bba1)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=194 mode=baseline oom=False vram=5960MB gpu=49086ms
+  [T1] proofnet Strip_Comments: tok=194 mode=baseline oom=False vram=5960MB gpu=49042ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=194, sha=62b0bba1)
+  [T1] proofnet Full_History: tok=134 mode=passthrough_full oom=False vram=5947MB gpu=54355ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=134, sha=baa402da)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=134 mode=baseline oom=False vram=5947MB gpu=54798ms
+  [T1] proofnet Strip_Comments: tok=134 mode=baseline oom=False vram=5947MB gpu=54876ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=134, sha=baa402da)
+  [T1] proofnet Full_History: tok=172 mode=passthrough_full oom=False vram=5955MB gpu=41183ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=172, sha=196c6ab2)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=172 mode=baseline oom=False vram=5955MB gpu=41165ms
+  [T1] proofnet Strip_Comments: tok=172 mode=baseline oom=False vram=5955MB gpu=41046ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=172, sha=196c6ab2)
+  [T1] proofnet Full_History: tok=180 mode=passthrough_full oom=False vram=5957MB gpu=54934ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=180, sha=23552ec5)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=180 mode=baseline oom=False vram=5957MB gpu=55543ms
+  [T1] proofnet Strip_Comments: tok=180 mode=baseline oom=False vram=5957MB gpu=55295ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=180, sha=23552ec5)
+  [T1] proofnet Full_History: tok=216 mode=passthrough_full oom=False vram=5964MB gpu=40283ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=216, sha=bb467272)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=216 mode=baseline oom=False vram=5964MB gpu=40394ms
+  [T1] proofnet Strip_Comments: tok=212 mode=baseline oom=False vram=5963MB gpu=45071ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=216, sha=bb467272)
+  [T1] proofnet Full_History: tok=152 mode=passthrough_full oom=False vram=5951MB gpu=47625ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=152, sha=14ce922c)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=152 mode=baseline oom=False vram=5951MB gpu=46978ms
+  [T1] proofnet Strip_Comments: tok=152 mode=baseline oom=False vram=5951MB gpu=46813ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=152, sha=14ce922c)
+  [T1] proofnet Full_History: tok=200 mode=passthrough_full oom=False vram=5961MB gpu=24377ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=200, sha=0a069926)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=200 mode=baseline oom=False vram=5961MB gpu=24422ms
+  [T1] proofnet Strip_Comments: tok=200 mode=baseline oom=False vram=5961MB gpu=24344ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=200, sha=0a069926)
+  [T1] proofnet Full_History: tok=172 mode=passthrough_full oom=False vram=5955MB gpu=31425ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=172, sha=5f63ccd2)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=172 mode=baseline oom=False vram=5955MB gpu=31429ms
+  [T1] proofnet Strip_Comments: tok=172 mode=baseline oom=False vram=5955MB gpu=31365ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=172, sha=5f63ccd2)
+  [T1] proofnet Full_History: tok=258 mode=passthrough_full oom=False vram=5976MB gpu=46328ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=258, sha=d25cf9f7)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=258 mode=baseline oom=False vram=5976MB gpu=46226ms
+  [T1] proofnet Strip_Comments: tok=258 mode=baseline oom=False vram=5976MB gpu=46170ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=258, sha=d25cf9f7)
+  [T1] proofnet Full_History: tok=286 mode=passthrough_full oom=False vram=5983MB gpu=43235ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=286, sha=97af65d6)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=286 mode=baseline oom=False vram=5983MB gpu=43247ms
+  [T1] proofnet Strip_Comments: tok=286 mode=baseline oom=False vram=5983MB gpu=43300ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=286, sha=97af65d6)
+  [T1] proofnet Full_History: tok=166 mode=passthrough_full oom=False vram=5954MB gpu=54493ms
+  [T1] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=166, sha=884f18b0)
+  [T1] proofnet Syntactic_G1G2_Fixed: tok=166 mode=baseline oom=False vram=5954MB gpu=54353ms
+  [T1] proofnet Strip_Comments: tok=166 mode=baseline oom=False vram=5954MB gpu=54353ms
+  [T1] proofnet Graph_RePrompt: REUSED from Full_History (tok=166, sha=884f18b0)
+[Turn 1 Stage B] Active Lean workers=6 (rss_limit=5800 MB, rss_anon_limit=2500 MB, jobs=442)
+[Turn 1 Stage B] C3 sha256 cache hits=189 misses=1333 entries=1150
+[Turn 1 Stage B] Closed 6 Lean worker(s) cleanly.
+[Turn 2 Stage A] Loading Goedel-Prover-V2-8B NF4 for 405 pending jobs...
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<05:19,  1.25it/s]Loading weights:   1%|          | 2/399 [00:01<03:56,  1.68it/s]Loading weights:   1%|▏         | 5/399 [00:01<01:19,  4.93it/s]Loading weights:   4%|▍         | 15/399 [00:01<00:21, 18.15it/s]Loading weights:   5%|▌         | 21/399 [00:01<00:15, 24.69it/s]Loading weights:   7%|▋         | 27/399 [00:01<00:12, 30.81it/s]Loading weights:   9%|▉         | 37/399 [00:01<00:08, 44.36it/s]Loading weights:  11%|█         | 44/399 [00:01<00:07, 45.90it/s]Loading weights:  13%|█▎        | 50/399 [00:02<00:08, 41.67it/s]Loading weights:  15%|█▌        | 60/399 [00:02<00:06, 52.26it/s]Loading weights:  18%|█▊        | 70/399 [00:02<00:05, 61.91it/s]Loading weights:  20%|█▉        | 78/399 [00:02<00:04, 65.45it/s]Loading weights:  22%|██▏       | 86/399 [00:02<00:04, 63.08it/s]Loading weights:  23%|██▎       | 93/399 [00:02<00:04, 63.63it/s]Loading weights:  26%|██▌       | 103/399 [00:02<00:04, 66.35it/s]Loading weights:  28%|██▊       | 110/399 [00:02<00:04, 67.07it/s]Loading weights:  29%|██▉       | 117/399 [00:03<00:04, 62.53it/s]Loading weights:  32%|███▏      | 126/399 [00:03<00:04, 66.59it/s]Loading weights:  34%|███▍      | 137/399 [00:03<00:03, 69.66it/s]Loading weights:  37%|███▋      | 147/399 [00:03<00:03, 74.49it/s]Loading weights:  39%|███▉      | 156/399 [00:03<00:03, 78.24it/s]Loading weights:  41%|████      | 164/399 [00:03<00:03, 73.54it/s]Loading weights:  43%|████▎     | 172/399 [00:03<00:03, 70.29it/s]Loading weights:  45%|████▌     | 181/399 [00:03<00:02, 73.61it/s]Loading weights:  48%|████▊     | 191/399 [00:04<00:02, 77.84it/s]Loading weights:  50%|████▉     | 199/399 [00:04<00:02, 72.80it/s]Loading weights:  52%|█████▏    | 207/399 [00:04<00:02, 70.05it/s]Loading weights:  54%|█████▍    | 215/399 [00:04<00:02, 66.81it/s]Loading weights:  56%|█████▋    | 225/399 [00:04<00:02, 71.07it/s]Loading weights:  59%|█████▉    | 235/399 [00:04<00:02, 75.68it/s]Loading weights:  61%|██████    | 243/399 [00:04<00:02, 75.17it/s]Loading weights:  63%|██████▎   | 251/399 [00:04<00:02, 68.27it/s]Loading weights:  65%|██████▍   | 258/399 [00:05<00:02, 68.34it/s]Loading weights:  67%|██████▋   | 268/399 [00:05<00:01, 74.38it/s]Loading weights:  69%|██████▉   | 276/399 [00:05<00:01, 73.90it/s]Loading weights:  71%|███████   | 284/399 [00:05<00:01, 71.90it/s]Loading weights:  73%|███████▎  | 292/399 [00:05<00:01, 66.20it/s]Loading weights:  76%|███████▌  | 303/399 [00:05<00:01, 70.92it/s]Loading weights:  79%|███████▊  | 314/399 [00:05<00:01, 74.08it/s]Loading weights:  81%|████████  | 324/399 [00:05<00:00, 79.82it/s]Loading weights:  84%|████████▎ | 334/399 [00:06<00:00, 83.80it/s]Loading weights:  86%|████████▋ | 345/399 [00:06<00:00, 82.99it/s]Loading weights:  89%|████████▉ | 356/399 [00:06<00:00, 82.90it/s]Loading weights:  91%|█████████▏| 365/399 [00:06<00:00, 80.51it/s]Loading weights:  94%|█████████▎| 374/399 [00:06<00:00, 77.10it/s]Loading weights:  96%|█████████▌| 382/399 [00:06<00:00, 73.31it/s]Loading weights:  98%|█████████▊| 390/399 [00:06<00:00, 69.17it/s]Loading weights: 100%|██████████| 399/399 [00:06<00:00, 58.22it/s]
+  [T2] c2f719ee Full_History: tok=2179 mode=passthrough_full oom=False vram=6398MB gpu=56769ms
+  [T2] c2f719ee Sliding_Window_Recent: REUSED from Full_History (tok=2179, sha=1d761653)
+  [T2] c2f719ee Syntactic_G1G2_Fixed: tok=1210 mode=baseline oom=False vram=6186MB gpu=55554ms
+  [T2] c2f719ee Strip_Comments: tok=2018 mode=baseline oom=False vram=6366MB gpu=56123ms
+  [T2] c2f719ee Graph_RePrompt: REUSED from Full_History (tok=2179, sha=1d761653)
+  [T2] ee015435 Full_History: tok=2633 mode=passthrough_full oom=False vram=6502MB gpu=56114ms
+  [T2] ee015435 Sliding_Window_Recent: REUSED from Full_History (tok=2633, sha=817d90d9)
+  [T2] ee015435 Syntactic_G1G2_Fixed: tok=2135 mode=baseline oom=False vram=6391MB gpu=23149ms
+  [T2] ee015435 Strip_Comments: tok=1776 mode=baseline oom=False vram=6311MB gpu=55805ms
+  [T2] ee015435 Graph_RePrompt: REUSED from Full_History (tok=2633, sha=817d90d9)
+  [T2] afbefb89 Syntactic_G1G2_Fixed: tok=1729 mode=baseline oom=False vram=6301MB gpu=13235ms
+  [T2] afbefb89 Strip_Comments: tok=1318 mode=baseline oom=False vram=6211MB gpu=55593ms
+  [T2] 2c4c7f91 Syntactic_G1G2_Fixed: tok=2169 mode=baseline oom=False vram=6397MB gpu=24135ms
+  [T2] a4b85e17 Syntactic_G1G2_Fixed: tok=1458 mode=baseline oom=False vram=6242MB gpu=22024ms
+  [T2] 414ac6b1 Full_History: tok=2073 mode=passthrough_full oom=False vram=6375MB gpu=22721ms
+  [T2] 414ac6b1 Sliding_Window_Recent: REUSED from Full_History (tok=2073, sha=d90e2ef3)
+  [T2] 414ac6b1 Syntactic_G1G2_Fixed: tok=1269 mode=baseline oom=False vram=6200MB gpu=36407ms
+  [T2] 414ac6b1 Strip_Comments: tok=1601 mode=baseline oom=False vram=6273MB gpu=41080ms
+  [T2] 414ac6b1 Graph_RePrompt: REUSED from Full_History (tok=2073, sha=d90e2ef3)
+  [T2] dc9d83c3 Full_History: tok=2685 mode=passthrough_full oom=False vram=6509MB gpu=55921ms
+  [T2] dc9d83c3 Sliding_Window_Recent: REUSED from Full_History (tok=2685, sha=be32648e)
+  [T2] dc9d83c3 Syntactic_G1G2_Fixed: tok=915 mode=baseline oom=False vram=6122MB gpu=4250ms
+  [T2] dc9d83c3 Strip_Comments: tok=2274 mode=baseline oom=False vram=6422MB gpu=51540ms
+  [T2] dc9d83c3 Graph_RePrompt: REUSED from Full_History (tok=2685, sha=be32648e)
+  [T2] c6d4f82d Syntactic_G1G2_Fixed: tok=1562 mode=baseline oom=False vram=6263MB gpu=19420ms
+  [T2] c6d4f82d Strip_Comments: tok=1412 mode=baseline oom=False vram=6232MB gpu=19873ms
+  [T2] 06ec654b Full_History: tok=2275 mode=passthrough_full oom=False vram=6423MB gpu=17467ms
+  [T2] 06ec654b Sliding_Window_Recent: REUSED from Full_History (tok=2275, sha=2c8b22b4)
+  [T2] 06ec654b Syntactic_G1G2_Fixed: tok=1334 mode=baseline oom=False vram=6214MB gpu=55479ms
+  [T2] 06ec654b Strip_Comments: tok=1758 mode=baseline oom=False vram=6307MB gpu=9905ms
+  [T2] 06ec654b Graph_RePrompt: REUSED from Full_History (tok=2275, sha=2c8b22b4)
+  [T2] b5cb392b Full_History: tok=2040 mode=passthrough_full oom=False vram=6370MB gpu=55805ms
+  [T2] b5cb392b Sliding_Window_Recent: REUSED from Full_History (tok=2040, sha=4ce9d07c)
+  [T2] b5cb392b Strip_Comments: tok=1493 mode=baseline oom=False vram=6248MB gpu=55534ms
+  [T2] b5cb392b Graph_RePrompt: REUSED from Full_History (tok=2040, sha=4ce9d07c)
+  [T2] 70ba7d47 Syntactic_G1G2_Fixed: tok=1691 mode=baseline oom=False vram=6294MB gpu=47806ms
+  [T2] 7099cf8f Syntactic_G1G2_Fixed: tok=1381 mode=baseline oom=False vram=6225MB gpu=36674ms
+  [T2] 53e6e720 Full_History: tok=2448 mode=passthrough_full oom=False vram=6462MB gpu=18027ms
+  [T2] 53e6e720 Sliding_Window_Recent: REUSED from Full_History (tok=2448, sha=81218161)
+  [T2] 53e6e720 Syntactic_G1G2_Fixed: tok=1456 mode=baseline oom=False vram=6241MB gpu=16750ms
+  [T2] 53e6e720 Strip_Comments: tok=2058 mode=baseline oom=False vram=6372MB gpu=46338ms
+  [T2] 53e6e720 Graph_RePrompt: REUSED from Full_History (tok=2448, sha=81218161)
+  [T2] 774891cf Full_History: tok=2308 mode=passthrough_full oom=False vram=6426MB gpu=40312ms
+  [T2] 774891cf Sliding_Window_Recent: REUSED from Full_History (tok=2308, sha=a6bedf09)
+  [T2] 774891cf Syntactic_G1G2_Fixed: tok=1878 mode=baseline oom=False vram=6336MB gpu=55804ms
+  [T2] 774891cf Strip_Comments: tok=2021 mode=baseline oom=False vram=6367MB gpu=56102ms
+  [T2] 774891cf Graph_RePrompt: REUSED from Full_History (tok=2308, sha=a6bedf09)
+  [T2] e0f3dada Full_History: tok=2267 mode=passthrough_full oom=False vram=6423MB gpu=7381ms
+  [T2] e0f3dada Sliding_Window_Recent: REUSED from Full_History (tok=2267, sha=eaccf042)
+  [T2] e0f3dada Syntactic_G1G2_Fixed: tok=2267 mode=baseline oom=False vram=6423MB gpu=7386ms
+  [T2] e0f3dada Strip_Comments: tok=1267 mode=baseline oom=False vram=6200MB gpu=18194ms
+  [T2] e0f3dada Graph_RePrompt: REUSED from Full_History (tok=2267, sha=eaccf042)
+  [T2] acd9ac9d Full_History: tok=2121 mode=passthrough_full oom=False vram=6391MB gpu=32391ms
+  [T2] acd9ac9d Sliding_Window_Recent: REUSED from Full_History (tok=2121, sha=43385afb)
+  [T2] acd9ac9d Syntactic_G1G2_Fixed: tok=621 mode=baseline oom=False vram=6059MB gpu=5381ms
+  [T2] acd9ac9d Strip_Comments: tok=1701 mode=baseline oom=False vram=6295MB gpu=43159ms
+  [T2] acd9ac9d Graph_RePrompt: REUSED from Full_History (tok=2121, sha=43385afb)
+  [T2] aee8b880 Full_History: tok=1995 mode=passthrough_full oom=False vram=6361MB gpu=52723ms
+  [T2] aee8b880 Sliding_Window_Recent: REUSED from Full_History (tok=1995, sha=011a27ae)
+  [T2] aee8b880 Syntactic_G1G2_Fixed: tok=1908 mode=baseline oom=False vram=6341MB gpu=55696ms
+  [T2] aee8b880 Strip_Comments: tok=1578 mode=baseline oom=False vram=6268MB gpu=55532ms
+  [T2] aee8b880 Graph_RePrompt: REUSED from Full_History (tok=1995, sha=011a27ae)
+  [T2] 44704db1 Full_History: tok=1883 mode=passthrough_full oom=False vram=6336MB gpu=4233ms
+  [T2] 44704db1 Sliding_Window_Recent: REUSED from Full_History (tok=1883, sha=7f0ec953)
+  [T2] 44704db1 Syntactic_G1G2_Fixed: tok=1725 mode=baseline oom=False vram=6299MB gpu=4337ms
+  [T2] 44704db1 Strip_Comments: tok=1574 mode=baseline oom=False vram=6267MB gpu=4350ms
+  [T2] 44704db1 Graph_RePrompt: REUSED from Full_History (tok=1883, sha=7f0ec953)
+  [T2] 96172586 Full_History: tok=2192 mode=passthrough_full oom=False vram=6404MB gpu=56087ms
+  [T2] 96172586 Sliding_Window_Recent: REUSED from Full_History (tok=2192, sha=e3b1828d)
+  [T2] 96172586 Syntactic_G1G2_Fixed: tok=1612 mode=baseline oom=False vram=6276MB gpu=13737ms
+  [T2] 96172586 Strip_Comments: tok=1800 mode=baseline oom=False vram=6316MB gpu=55695ms
+  [T2] 96172586 Graph_RePrompt: REUSED from Full_History (tok=2192, sha=e3b1828d)
+  [T2] 4b794509 Full_History: tok=2124 mode=passthrough_full oom=False vram=6391MB gpu=23518ms
+  [T2] 4b794509 Sliding_Window_Recent: REUSED from Full_History (tok=2124, sha=3d2d08cd)
+  [T2] 4b794509 Syntactic_G1G2_Fixed: tok=1110 mode=baseline oom=False vram=6165MB gpu=9014ms
+  [T2] 4b794509 Strip_Comments: tok=1776 mode=baseline oom=False vram=6311MB gpu=23344ms
+  [T2] 4b794509 Graph_RePrompt: REUSED from Full_History (tok=2124, sha=3d2d08cd)
+  [T2] 63a3f3f5 Syntactic_G1G2_Fixed: tok=1339 mode=baseline oom=False vram=6215MB gpu=10564ms
+  [T2] 63a3f3f5 Strip_Comments: tok=1464 mode=baseline oom=False vram=6243MB gpu=19958ms
+  [T2] 2e3af27e Full_History: tok=2620 mode=passthrough_full oom=False vram=6498MB gpu=19209ms
+  [T2] 2e3af27e Sliding_Window_Recent: REUSED from Full_History (tok=2620, sha=abfd2ba8)
+  [T2] 2e3af27e Syntactic_G1G2_Fixed: tok=762 mode=baseline oom=False vram=6089MB gpu=5814ms
+  [T2] 2e3af27e Strip_Comments: tok=1799 mode=baseline oom=False vram=6315MB gpu=14129ms
+  [T2] 2e3af27e Graph_RePrompt: REUSED from Full_History (tok=2620, sha=abfd2ba8)
+  [T2] e7243e7b Syntactic_G1G2_Fixed: tok=980 mode=baseline oom=False vram=6139MB gpu=22457ms
+  [T2] e7243e7b Strip_Comments: tok=2275 mode=baseline oom=False vram=6423MB gpu=38844ms
+  [T2] c5215b17 Full_History: tok=2312 mode=passthrough_full oom=False vram=6427MB gpu=56031ms
+  [T2] c5215b17 Sliding_Window_Recent: REUSED from Full_History (tok=2312, sha=e13e8aa9)
+  [T2] c5215b17 Syntactic_G1G2_Fixed: tok=1820 mode=baseline oom=False vram=6321MB gpu=55840ms
+  [T2] c5215b17 Strip_Comments: tok=2085 mode=baseline oom=False vram=6378MB gpu=55821ms
+  [T2] c5215b17 Graph_RePrompt: REUSED from Full_History (tok=2312, sha=e13e8aa9)
+  [T2] 6a6ad2e1 Syntactic_G1G2_Fixed: tok=740 mode=baseline oom=False vram=6085MB gpu=10290ms
+  [T2] d91e2dc7 Syntactic_G1G2_Fixed: tok=2713 mode=baseline oom=False vram=6517MB gpu=13422ms
+  [T2] d91e2dc7 Strip_Comments: tok=3097 mode=baseline oom=False vram=6599MB gpu=56222ms
+  [T2] 0f6e6bd4 Syntactic_G1G2_Fixed: tok=1222 mode=baseline oom=False vram=6190MB gpu=3108ms
+  [T2] 0f6e6bd4 Strip_Comments: tok=2958 mode=baseline oom=False vram=6572MB gpu=3320ms
+  [T2] 31891b12 Syntactic_G1G2_Fixed: tok=2533 mode=baseline oom=False vram=6480MB gpu=22139ms
+  [T2] 31891b12 Strip_Comments: tok=2694 mode=baseline oom=False vram=6512MB gpu=19420ms
+  [T2] 744b2318 Full_History: tok=3360 mode=passthrough_full oom=False vram=6658MB gpu=56468ms
+  [T2] 744b2318 Sliding_Window_Recent: tok=3176 mode=baseline oom=False vram=6618MB gpu=56163ms
+  [T2] 744b2318 Syntactic_G1G2_Fixed: tok=1462 mode=baseline oom=False vram=6243MB gpu=18602ms
+  [T2] 744b2318 Strip_Comments: tok=3102 mode=baseline oom=False vram=6601MB gpu=56258ms
+  [T2] 744b2318 Graph_RePrompt: tok=2130 mode=graph_reprompt oom=False vram=6391MB gpu=55891ms
+  [T2] e88fc2fc Sliding_Window_Recent: tok=3196 mode=baseline oom=False vram=6622MB gpu=42795ms
+  [T2] 55948696 Full_History: tok=4052 mode=passthrough_full oom=False vram=6812MB gpu=11392ms
+  [T2] 55948696 Sliding_Window_Recent: tok=565 mode=baseline oom=False vram=6047MB gpu=26502ms
+  [T2] 55948696 Syntactic_G1G2_Fixed: tok=2896 mode=baseline oom=False vram=6557MB gpu=20771ms
+  [T2] 55948696 Strip_Comments: tok=2997 mode=baseline oom=False vram=6579MB gpu=18789ms
+  [T2] 55948696 Graph_RePrompt: tok=1858 mode=graph_reprompt oom=False vram=6330MB gpu=20248ms
+  [T2] 937198e9 Full_History: tok=3110 mode=passthrough_full oom=False vram=6602MB gpu=56299ms
+  [T2] 937198e9 Sliding_Window_Recent: REUSED from Full_History (tok=3110, sha=df85fe85)
+  [T2] 937198e9 Syntactic_G1G2_Fixed: tok=1171 mode=baseline oom=False vram=6177MB gpu=10598ms
+  [T2] 937198e9 Strip_Comments: tok=2109 mode=baseline oom=False vram=6385MB gpu=43544ms
+  [T2] 937198e9 Graph_RePrompt: REUSED from Full_History (tok=3110, sha=df85fe85)
+  [T2] 0614128d Syntactic_G1G2_Fixed: tok=817 mode=baseline oom=False vram=6101MB gpu=22281ms
+  [T2] 0614128d Strip_Comments: tok=2355 mode=baseline oom=False vram=6441MB gpu=49598ms
+  [T2] bdbaaa52 Full_History: tok=3464 mode=passthrough_full oom=False vram=6684MB gpu=17792ms
+  [T2] bdbaaa52 Sliding_Window_Recent: tok=3173 mode=baseline oom=False vram=6618MB gpu=17664ms
+  [T2] bdbaaa52 Syntactic_G1G2_Fixed: tok=2983 mode=baseline oom=False vram=6575MB gpu=22860ms
+  [T2] bdbaaa52 Strip_Comments: tok=2580 mode=baseline oom=False vram=6487MB gpu=15068ms
+  [T2] bdbaaa52 Graph_RePrompt: tok=3144 mode=graph_reprompt oom=False vram=6616MB gpu=17647ms
+  [T2] 85e6ceaf Full_History: tok=4185 mode=passthrough_full oom=False vram=6839MB gpu=18305ms
+  [T2] 85e6ceaf Sliding_Window_Recent: tok=3179 mode=baseline oom=False vram=6620MB gpu=21567ms
+  [T2] 85e6ceaf Syntactic_G1G2_Fixed: tok=1009 mode=baseline oom=False vram=6143MB gpu=22691ms
+  [T2] 85e6ceaf Strip_Comments: tok=3803 mode=baseline oom=False vram=6762MB gpu=56705ms
+  [T2] 85e6ceaf Graph_RePrompt: tok=3198 mode=graph_reprompt oom=False vram=6622MB gpu=51510ms
+  [T2] f2d2e989 Strip_Comments: tok=3097 mode=baseline oom=False vram=6599MB gpu=56149ms
+  [T2] 798e0334 Full_History: tok=3599 mode=passthrough_full oom=False vram=6712MB gpu=20486ms
+  [T2] 798e0334 Sliding_Window_Recent: tok=3200 mode=baseline oom=False vram=6623MB gpu=22886ms
+  [T2] 798e0334 Syntactic_G1G2_Fixed: tok=3103 mode=baseline oom=False vram=6601MB gpu=26192ms
+  [T2] 798e0334 Strip_Comments: tok=2199 mode=baseline oom=False vram=6404MB gpu=7128ms
+  [T2] 798e0334 Graph_RePrompt: tok=3174 mode=graph_reprompt oom=False vram=6618MB gpu=20558ms
+  [T2] f89f69bb Full_History: tok=3642 mode=passthrough_full oom=False vram=6725MB gpu=15271ms
+  [T2] f89f69bb Sliding_Window_Recent: tok=3197 mode=baseline oom=False vram=6622MB gpu=10138ms
+  [T2] f89f69bb Syntactic_G1G2_Fixed: tok=3158 mode=baseline oom=False vram=6615MB gpu=17968ms
+  [T2] f89f69bb Strip_Comments: tok=2498 mode=baseline oom=False vram=6472MB gpu=9847ms
+  [T2] f89f69bb Graph_RePrompt: tok=2521 mode=graph_reprompt oom=False vram=6479MB gpu=18350ms
+  [T2] 3cfae0dd Full_History: tok=3212 mode=passthrough_full oom=False vram=6628MB gpu=56055ms
+  [T2] 3cfae0dd Sliding_Window_Recent: tok=3195 mode=baseline oom=False vram=6622MB gpu=56056ms
+  [T2] 3cfae0dd Syntactic_G1G2_Fixed: tok=2858 mode=baseline oom=False vram=6547MB gpu=55673ms
+  [T2] 3cfae0dd Strip_Comments: tok=2520 mode=baseline oom=False vram=6478MB gpu=55688ms
+  [T2] 3cfae0dd Graph_RePrompt: tok=3186 mode=graph_reprompt oom=False vram=6621MB gpu=56823ms
+  [T2] 922b737c Full_History: tok=3617 mode=passthrough_full oom=False vram=6716MB gpu=56583ms
+  [T2] 922b737c Sliding_Window_Recent: tok=3199 mode=baseline oom=False vram=6622MB gpu=56127ms
+  [T2] 922b737c Syntactic_G1G2_Fixed: tok=2857 mode=baseline oom=False vram=6547MB gpu=25366ms
+  [T2] 922b737c Strip_Comments: tok=2872 mode=baseline oom=False vram=6555MB gpu=22083ms
+  [T2] 922b737c Graph_RePrompt: tok=3139 mode=graph_reprompt oom=False vram=6615MB gpu=56139ms
+  [T2] d0724e69 Syntactic_G1G2_Fixed: tok=2208 mode=baseline oom=False vram=6405MB gpu=17412ms
+  [T2] 8e1a276f Full_History: tok=3732 mode=passthrough_full oom=False vram=6744MB gpu=56574ms
+  [T2] 8e1a276f Sliding_Window_Recent: tok=3182 mode=baseline oom=False vram=6620MB gpu=56201ms
+  [T2] 8e1a276f Syntactic_G1G2_Fixed: tok=2405 mode=baseline oom=False vram=6449MB gpu=55906ms
+  [T2] 8e1a276f Strip_Comments: tok=3112 mode=baseline oom=False vram=6603MB gpu=56151ms
+  [T2] 8e1a276f Graph_RePrompt: tok=3170 mode=graph_reprompt oom=False vram=6617MB gpu=56257ms
+  [T2] 4dc03770 Syntactic_G1G2_Fixed: tok=1667 mode=baseline oom=False vram=6288MB gpu=13006ms
+  [T2] 90d9fe16 Full_History: tok=3094 mode=passthrough_full oom=False vram=6599MB gpu=56028ms
+  [T2] 90d9fe16 Sliding_Window_Recent: REUSED from Full_History (tok=3094, sha=4c940c98)
+  [T2] 90d9fe16 Syntactic_G1G2_Fixed: tok=2493 mode=baseline oom=False vram=6467MB gpu=5217ms
+  [T2] 90d9fe16 Strip_Comments: tok=2252 mode=baseline oom=False vram=6420MB gpu=55766ms
+  [T2] 90d9fe16 Graph_RePrompt: REUSED from Full_History (tok=3094, sha=4c940c98)
+  [T2] e0e71d23 Full_History: tok=3003 mode=passthrough_full oom=False vram=6580MB gpu=56048ms
+  [T2] e0e71d23 Sliding_Window_Recent: REUSED from Full_History (tok=3003, sha=4fbacff9)
+  [T2] e0e71d23 Syntactic_G1G2_Fixed: tok=729 mode=baseline oom=False vram=6082MB gpu=13458ms
+  [T2] e0e71d23 Strip_Comments: tok=2466 mode=baseline oom=False vram=6462MB gpu=16667ms
+  [T2] e0e71d23 Graph_RePrompt: REUSED from Full_History (tok=3003, sha=4fbacff9)
+  [T2] 01b25a0f Full_History: tok=3258 mode=passthrough_full oom=False vram=6635MB gpu=56347ms
+  [T2] 01b25a0f Sliding_Window_Recent: tok=3132 mode=baseline oom=False vram=6610MB gpu=51458ms
+  [T2] 01b25a0f Syntactic_G1G2_Fixed: tok=2688 mode=baseline oom=False vram=6510MB gpu=37821ms
+  [T2] 01b25a0f Graph_RePrompt: tok=2910 mode=graph_reprompt oom=False vram=6560MB gpu=55957ms
+  [T2] f3daa498 Full_History: tok=3346 mode=passthrough_full oom=False vram=6654MB gpu=56442ms
+  [T2] f3daa498 Sliding_Window_Recent: tok=3154 mode=baseline oom=False vram=6615MB gpu=56115ms
+  [T2] f3daa498 Syntactic_G1G2_Fixed: tok=1198 mode=baseline oom=False vram=6184MB gpu=5345ms
+  [T2] f3daa498 Strip_Comments: tok=2752 mode=baseline oom=False vram=6525MB gpu=55697ms
+  [T2] f3daa498 Graph_RePrompt: tok=1823 mode=graph_reprompt oom=False vram=6322MB gpu=55442ms
+  [T2] 7ccd3ad3 Full_History: tok=3517 mode=passthrough_full oom=False vram=6692MB gpu=56107ms
+  [T2] 7ccd3ad3 Sliding_Window_Recent: tok=3197 mode=baseline oom=False vram=6622MB gpu=56117ms
+  [T2] 7ccd3ad3 Syntactic_G1G2_Fixed: tok=1772 mode=baseline oom=False vram=6310MB gpu=56243ms
+  [T2] 7ccd3ad3 Strip_Comments: tok=2593 mode=baseline oom=False vram=6490MB gpu=29075ms
+  [T2] 7ccd3ad3 Graph_RePrompt: tok=3028 mode=graph_reprompt oom=False vram=6587MB gpu=56570ms
+  [T2] 092b18d9 Syntactic_G1G2_Fixed: tok=3079 mode=baseline oom=False vram=6595MB gpu=26274ms
+  [T2] 03c42179 Sliding_Window_Recent: tok=3193 mode=baseline oom=False vram=6622MB gpu=18359ms
+  [T2] 03c42179 Syntactic_G1G2_Fixed: tok=678 mode=baseline oom=False vram=6071MB gpu=6681ms
+  [T2] 03c42179 Graph_RePrompt: tok=3090 mode=graph_reprompt oom=False vram=6598MB gpu=17500ms
+  [T2] 13bcf9fb Full_History: MONOTONIC_OOM_SKIP (tok=6449)
+  [T2] 13bcf9fb Sliding_Window_Recent: tok=3130 mode=baseline oom=False vram=6610MB gpu=56172ms
+  [T2] 13bcf9fb Syntactic_G1G2_Fixed: tok=2900 mode=baseline oom=False vram=6558MB gpu=29869ms
+  [T2] 13bcf9fb Strip_Comments: tok=6302 mode=baseline oom=False vram=7343MB gpu=59721ms
+  [T2] 13bcf9fb Graph_RePrompt: tok=3188 mode=graph_reprompt oom=False vram=6621MB gpu=56243ms
+  [T2] b2caa51c Full_History: tok=5502 mode=passthrough_full oom=False vram=7146MB gpu=44229ms
+  [T2] b2caa51c Sliding_Window_Recent: tok=1071 mode=baseline oom=False vram=6156MB gpu=54984ms
+  [T2] b2caa51c Syntactic_G1G2_Fixed: tok=3656 mode=baseline oom=False vram=6728MB gpu=24036ms
+  [T2] b2caa51c Strip_Comments: tok=4050 mode=baseline oom=False vram=6812MB gpu=32202ms
+  [T2] b2caa51c Graph_RePrompt: tok=3172 mode=graph_reprompt oom=False vram=6618MB gpu=53233ms
+  [T2] c7bcb421 Full_History: MONOTONIC_OOM_SKIP (tok=8407)
+  [T2] c7bcb421 Sliding_Window_Recent: tok=3194 mode=baseline oom=False vram=6622MB gpu=26079ms
+  [T2] c7bcb421 Syntactic_G1G2_Fixed: tok=4837 mode=baseline oom=False vram=6990MB gpu=50434ms
+  [T2] c7bcb421 Strip_Comments: MONOTONIC_OOM_SKIP (tok=6653)
+  [T2] c7bcb421 Graph_RePrompt: tok=3123 mode=graph_reprompt oom=False vram=6609MB gpu=48246ms
+  [T2] 737f112a Full_History: tok=4580 mode=passthrough_full oom=False vram=6931MB gpu=38468ms
+  [T2] 737f112a Syntactic_G1G2_Fixed: tok=2691 mode=baseline oom=False vram=6511MB gpu=25047ms
+  [T2] 737f112a Strip_Comments: tok=3797 mode=baseline oom=False vram=6755MB gpu=32458ms
+  [T2] 737f112a Graph_RePrompt: tok=3194 mode=graph_reprompt oom=False vram=6622MB gpu=23992ms
+  [T2] c860406e Full_History: tok=6165 mode=passthrough_full oom=False vram=7307MB gpu=58779ms
+  [T2] c860406e Sliding_Window_Recent: tok=682 mode=baseline oom=False vram=6071MB gpu=50166ms
+  [T2] c860406e Syntactic_G1G2_Fixed: tok=5935 mode=baseline oom=False vram=7258MB gpu=57900ms
+  [T2] c860406e Strip_Comments: tok=4361 mode=baseline oom=False vram=6877MB gpu=56572ms
+  [T2] c860406e Graph_RePrompt: tok=3180 mode=graph_reprompt oom=False vram=6620MB gpu=56156ms
+  [T2] 32fa2106 Sliding_Window_Recent: tok=3187 mode=baseline oom=False vram=6621MB gpu=48167ms
+  [T2] 32fa2106 Syntactic_G1G2_Fixed: tok=4489 mode=baseline oom=False vram=6910MB gpu=20017ms
+  [T2] 32fa2106 Strip_Comments: tok=4590 mode=baseline oom=False vram=6932MB gpu=28300ms
+  [T2] 32fa2106 Graph_RePrompt: tok=3122 mode=graph_reprompt oom=False vram=6609MB gpu=25449ms
+  [T2] eef2899b Full_History: tok=5221 mode=passthrough_full oom=False vram=7078MB gpu=40678ms
+  [T2] eef2899b Sliding_Window_Recent: tok=717 mode=baseline oom=False vram=6080MB gpu=54829ms
+  [T2] eef2899b Syntactic_G1G2_Fixed: tok=4122 mode=baseline oom=False vram=6825MB gpu=38252ms
+  [T2] eef2899b Strip_Comments: tok=4084 mode=baseline oom=False vram=6818MB gpu=56151ms
+  [T2] eef2899b Graph_RePrompt: tok=2195 mode=graph_reprompt oom=False vram=6406MB gpu=34026ms
+  [T2] 17cb24ed Full_History: tok=4799 mode=passthrough_full oom=False vram=6975MB gpu=39866ms
+  [T2] 17cb24ed Sliding_Window_Recent: tok=3195 mode=baseline oom=False vram=6622MB gpu=39014ms
+  [T2] 17cb24ed Syntactic_G1G2_Fixed: tok=2952 mode=baseline oom=False vram=6572MB gpu=50767ms
+  [T2] 17cb24ed Strip_Comments: tok=4709 mode=baseline oom=False vram=6955MB gpu=47392ms
+  [T2] 17cb24ed Graph_RePrompt: tok=3080 mode=graph_reprompt oom=False vram=6596MB gpu=40045ms
+  [T2] 6e65626a Syntactic_G1G2_Fixed: tok=2467 mode=baseline oom=False vram=6462MB gpu=23813ms
+  [T2] 6e65626a Graph_RePrompt: tok=2986 mode=graph_reprompt oom=False vram=6575MB gpu=10915ms
+  [T2] 768ce109 Sliding_Window_Recent: tok=3192 mode=baseline oom=False vram=6621MB gpu=13006ms
+  [T2] 54c5f104 Full_History: tok=4866 mode=passthrough_full oom=False vram=6992MB gpu=56619ms
+  [T2] 54c5f104 Sliding_Window_Recent: tok=3198 mode=baseline oom=False vram=6622MB gpu=55916ms
+  [T2] 54c5f104 Syntactic_G1G2_Fixed: tok=650 mode=baseline oom=False vram=6065MB gpu=7579ms
+  [T2] 54c5f104 Strip_Comments: tok=4680 mode=baseline oom=False vram=6951MB gpu=56652ms
+  [T2] 54c5f104 Graph_RePrompt: tok=3117 mode=graph_reprompt oom=False vram=6609MB gpu=53293ms
+  [T2] 6077fa7f Full_History: tok=6076 mode=passthrough_full oom=False vram=7285MB gpu=57311ms
+  [T2] 6077fa7f Sliding_Window_Recent: tok=920 mode=baseline oom=False vram=6124MB gpu=54940ms
+  [T2] 6077fa7f Syntactic_G1G2_Fixed: tok=3842 mode=baseline oom=False vram=6763MB gpu=56285ms
+  [T2] 6077fa7f Strip_Comments: tok=5203 mode=baseline oom=False vram=7075MB gpu=54204ms
+  [T2] 6077fa7f Graph_RePrompt: tok=2225 mode=graph_reprompt oom=False vram=6409MB gpu=56032ms
+  [T2] 49cbc1ea Full_History: tok=4690 mode=passthrough_full oom=False vram=6952MB gpu=17155ms
+  [T2] 49cbc1ea Sliding_Window_Recent: tok=3189 mode=baseline oom=False vram=6621MB gpu=57662ms
+  [T2] 49cbc1ea Syntactic_G1G2_Fixed: tok=4572 mode=baseline oom=False vram=6930MB gpu=58137ms
+  [T2] 49cbc1ea Strip_Comments: tok=4269 mode=baseline oom=False vram=6857MB gpu=12299ms
+  [T2] 49cbc1ea Graph_RePrompt: tok=3194 mode=graph_reprompt oom=False vram=6622MB gpu=44955ms
+  [T2] 341a4a84 Full_History: MONOTONIC_OOM_SKIP (tok=6667)
+  [T2] 341a4a84 Syntactic_G1G2_Fixed: tok=1316 mode=baseline oom=False vram=6211MB gpu=10274ms
+  [T2] bc479a28 Full_History: tok=5055 mode=passthrough_full oom=False vram=7038MB gpu=146251ms
+  [T2] bc479a28 Sliding_Window_Recent: tok=3196 mode=baseline oom=False vram=6622MB gpu=62894ms
+  [T2] bc479a28 Syntactic_G1G2_Fixed: tok=2891 mode=baseline oom=False vram=6557MB gpu=58429ms
+  [T2] bc479a28 Strip_Comments: tok=3706 mode=baseline oom=False vram=6735MB gpu=19905ms
+  [T2] bc479a28 Graph_RePrompt: tok=2966 mode=graph_reprompt oom=False vram=6573MB gpu=58110ms
+  [T2] dade72ea Full_History: MONOTONIC_OOM_SKIP (tok=7118)
+  [T2] dade72ea Graph_RePrompt: tok=1237 mode=graph_reprompt oom=False vram=6193MB gpu=4484ms
+  [T2] 7115cdfd Full_History: MONOTONIC_OOM_SKIP (tok=6300)
+  [T2] 7115cdfd Sliding_Window_Recent: tok=3179 mode=baseline oom=False vram=6620MB gpu=58517ms
+  [T2] 7115cdfd Syntactic_G1G2_Fixed: tok=1766 mode=baseline oom=False vram=6309MB gpu=4899ms
+  [T2] 7115cdfd Strip_Comments: tok=6510 mode=baseline oom=False vram=7391MB gpu=82831ms
+  [T2] 7115cdfd Graph_RePrompt: tok=3196 mode=graph_reprompt oom=False vram=6622MB gpu=57541ms
+  [T2] 032404bd Full_History: tok=4829 mode=passthrough_full oom=False vram=6989MB gpu=58438ms
+  [T2] 032404bd Sliding_Window_Recent: tok=3197 mode=baseline oom=False vram=6622MB gpu=57713ms
+  [T2] 032404bd Syntactic_G1G2_Fixed: tok=1546 mode=baseline oom=False vram=6261MB gpu=26049ms
+  [T2] 032404bd Strip_Comments: tok=4399 mode=baseline oom=False vram=6893MB gpu=59663ms
+  [T2] 032404bd Graph_RePrompt: tok=3074 mode=graph_reprompt oom=False vram=6594MB gpu=45319ms
+  [T2] 3f1b76d4 Full_History: tok=5133 mode=passthrough_full oom=False vram=7056MB gpu=60374ms
+  [T2] 3f1b76d4 Sliding_Window_Recent: tok=1262 mode=baseline oom=False vram=6198MB gpu=55339ms
+  [T2] 3f1b76d4 Syntactic_G1G2_Fixed: tok=3813 mode=baseline oom=False vram=6762MB gpu=18379ms
+  [T2] 3f1b76d4 Strip_Comments: tok=4053 mode=baseline oom=False vram=6812MB gpu=48028ms
+  [T2] 3f1b76d4 Graph_RePrompt: tok=2723 mode=graph_reprompt oom=False vram=6518MB gpu=56199ms
+  [T2] ebb71a50 Full_History: tok=4246 mode=passthrough_full oom=False vram=6855MB gpu=4747ms
+  [T2] ebb71a50 Sliding_Window_Recent: tok=3188 mode=baseline oom=False vram=6621MB gpu=18392ms
+  [T2] ebb71a50 Syntactic_G1G2_Fixed: tok=3188 mode=baseline oom=False vram=6621MB gpu=17250ms
+  [T2] ebb71a50 Strip_Comments: tok=3657 mode=baseline oom=False vram=6728MB gpu=14135ms
+  [T2] ebb71a50 Graph_RePrompt: tok=3196 mode=graph_reprompt oom=False vram=6622MB gpu=4292ms
+  [T2] 18cfe28d Full_History: tok=5236 mode=passthrough_full oom=False vram=7081MB gpu=30650ms
+  [T2] 18cfe28d Sliding_Window_Recent: tok=3196 mode=baseline oom=False vram=6622MB gpu=39267ms
+  [T2] 18cfe28d Syntactic_G1G2_Fixed: tok=4423 mode=baseline oom=False vram=6896MB gpu=38149ms
+  [T2] 18cfe28d Strip_Comments: tok=4180 mode=baseline oom=False vram=6840MB gpu=24344ms
+  [T2] 18cfe28d Graph_RePrompt: tok=3190 mode=graph_reprompt oom=False vram=6621MB gpu=31795ms
+  [T2] ed0b9480 Sliding_Window_Recent: tok=1372 mode=baseline oom=False vram=6222MB gpu=55700ms
+  [T2] ed0b9480 Syntactic_G1G2_Fixed: tok=4007 mode=baseline oom=False vram=6799MB gpu=54107ms
+  [T2] 88198abe Full_History: tok=5199 mode=passthrough_full oom=False vram=7075MB gpu=57467ms
+  [T2] 88198abe Sliding_Window_Recent: tok=3186 mode=baseline oom=False vram=6621MB gpu=56455ms
+  [T2] 88198abe Syntactic_G1G2_Fixed: tok=4476 mode=baseline oom=False vram=6904MB gpu=35613ms
+  [T2] 88198abe Strip_Comments: tok=4753 mode=baseline oom=False vram=6969MB gpu=57894ms
+  [T2] 88198abe Graph_RePrompt: tok=3172 mode=graph_reprompt oom=False vram=6618MB gpu=56826ms
+  [T2] 6d7d0a60 Full_History: tok=4521 mode=passthrough_full oom=False vram=6913MB gpu=6021ms
+  [T2] 6d7d0a60 Sliding_Window_Recent: tok=3179 mode=baseline oom=False vram=6620MB gpu=5394ms
+  [T2] 6d7d0a60 Syntactic_G1G2_Fixed: tok=2801 mode=baseline oom=False vram=6536MB gpu=5247ms
+  [T2] 6d7d0a60 Strip_Comments: tok=4352 mode=baseline oom=False vram=6876MB gpu=3412ms
+  [T2] 6d7d0a60 Graph_RePrompt: tok=3125 mode=graph_reprompt oom=False vram=6609MB gpu=1533ms
+  [T2] 7f97f493 Full_History: MONOTONIC_OOM_SKIP (tok=12104)
+  [T2] 7f97f493 Sliding_Window_Recent: tok=3196 mode=baseline oom=False vram=6622MB gpu=15103ms
+  [T2] 7f97f493 Syntactic_G1G2_Fixed: tok=5124 mode=baseline oom=False vram=7054MB gpu=44756ms
+  [T2] 7f97f493 Strip_Comments: MONOTONIC_OOM_SKIP (tok=10668)
+  [T2] 7f97f493 Graph_RePrompt: tok=2788 mode=graph_reprompt oom=False vram=6536MB gpu=56284ms
+  [T2] 178c7166 Full_History: tok=5509 mode=passthrough_full oom=False vram=7154MB gpu=46245ms
+  [T2] 178c7166 Sliding_Window_Recent: tok=3196 mode=baseline oom=False vram=6622MB gpu=50893ms
+  [T2] 178c7166 Syntactic_G1G2_Fixed: tok=4069 mode=baseline oom=False vram=6818MB gpu=6835ms
+  [T2] 178c7166 Strip_Comments: tok=5019 mode=baseline oom=False vram=7032MB gpu=57083ms
+  [T2] 178c7166 Graph_RePrompt: tok=3160 mode=graph_reprompt oom=False vram=6616MB gpu=47841ms
+  [T2] e06c99ff Full_History: MONOTONIC_OOM_SKIP (tok=16174)
+  [T2] e06c99ff Sliding_Window_Recent: tok=3171 mode=baseline oom=False vram=6618MB gpu=39921ms
+  [T2] e06c99ff Syntactic_G1G2_Fixed: tok=3907 mode=baseline oom=False vram=6783MB gpu=10809ms
+  [T2] e06c99ff Strip_Comments: MONOTONIC_OOM_SKIP (tok=15370)
+  [T2] e06c99ff Graph_RePrompt: tok=3196 mode=graph_reprompt oom=False vram=6622MB gpu=56869ms
+  [T2] 6c504120 Full_History: tok=6556 mode=passthrough_full oom=False vram=7405MB gpu=21630ms
+  [T2] 6c504120 Sliding_Window_Recent: tok=3170 mode=baseline oom=False vram=6617MB gpu=24204ms
+  [T2] 6c504120 Syntactic_G1G2_Fixed: tok=2386 mode=baseline oom=False vram=6446MB gpu=14151ms
+  [T2] 6c504120 Strip_Comments: tok=5825 mode=baseline oom=False vram=7226MB gpu=21584ms
+  [T2] 9c5c9010 Full_History: MONOTONIC_OOM_SKIP (tok=6431)
+  [T2] 9c5c9010 Syntactic_G1G2_Fixed: tok=2706 mode=baseline oom=False vram=6516MB gpu=12388ms
+  [T2] f6961950 Full_History: tok=4932 mode=passthrough_full oom=False vram=7012MB gpu=43093ms
+  [T2] f6961950 Sliding_Window_Recent: tok=3196 mode=baseline oom=False vram=6622MB gpu=37766ms
+  [T2] f6961950 Syntactic_G1G2_Fixed: tok=4925 mode=baseline oom=False vram=7010MB gpu=43439ms
+  [T2] f6961950 Strip_Comments: tok=4311 mode=baseline oom=False vram=6873MB gpu=56791ms
+  [T2] f6961950 Graph_RePrompt: tok=3188 mode=graph_reprompt oom=False vram=6621MB gpu=56242ms
+  [T2] 290688da Full_History: tok=5081 mode=passthrough_full oom=False vram=7053MB gpu=57292ms
+  [T2] 290688da Sliding_Window_Recent: tok=3199 mode=baseline oom=False vram=6622MB gpu=52672ms
+  [T2] 290688da Syntactic_G1G2_Fixed: tok=3158 mode=baseline oom=False vram=6615MB gpu=55277ms
+  [T2] 290688da Strip_Comments: tok=5081 mode=baseline oom=False vram=7053MB gpu=57185ms
+  [T2] 290688da Graph_RePrompt: tok=2264 mode=graph_reprompt oom=False vram=6422MB gpu=56063ms
+  [T2] 73834de8 Full_History: tok=4895 mode=passthrough_full oom=False vram=6999MB gpu=57356ms
+  [T2] 73834de8 Sliding_Window_Recent: tok=962 mode=baseline oom=False vram=6131MB gpu=46504ms
+  [T2] 73834de8 Syntactic_G1G2_Fixed: tok=4226 mode=baseline oom=False vram=6853MB gpu=31213ms
+  [T2] 73834de8 Strip_Comments: tok=3885 mode=baseline oom=False vram=6776MB gpu=56634ms
+  [T2] 73834de8 Graph_RePrompt: tok=2746 mode=graph_reprompt oom=False vram=6524MB gpu=56081ms
+  [T2] 8490f218 Full_History: MONOTONIC_OOM_SKIP (tok=26863)
+  [T2] 8490f218 Sliding_Window_Recent: tok=827 mode=baseline oom=False vram=6103MB gpu=55485ms
+  [T2] 8490f218 Syntactic_G1G2_Fixed: MONOTONIC_OOM_SKIP (tok=25894)
+  [T2] 8490f218 Strip_Comments: MONOTONIC_OOM_SKIP (tok=22195)
+  [T2] 8490f218 Graph_RePrompt: tok=1092 mode=graph_reprompt oom=False vram=6161MB gpu=55254ms
+  [T2] proofnet Full_History: tok=688 mode=passthrough_full oom=False vram=6074MB gpu=55171ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=688, sha=7b102f40)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=688 mode=baseline oom=False vram=6074MB gpu=55117ms
+  [T2] proofnet Strip_Comments: tok=688 mode=baseline oom=False vram=6074MB gpu=55141ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=688, sha=7b102f40)
+  [T2] proofnet Full_History: tok=678 mode=passthrough_full oom=False vram=6071MB gpu=55095ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=678, sha=9379863d)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=678 mode=baseline oom=False vram=6071MB gpu=55685ms
+  [T2] proofnet Strip_Comments: tok=678 mode=baseline oom=False vram=6071MB gpu=55984ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=678, sha=9379863d)
+  [T2] proofnet Full_History: tok=682 mode=passthrough_full oom=False vram=6071MB gpu=55807ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=682, sha=85c95ef3)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=682 mode=baseline oom=False vram=6071MB gpu=55708ms
+  [T2] proofnet Strip_Comments: tok=682 mode=baseline oom=False vram=6071MB gpu=55209ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=682, sha=85c95ef3)
+  [T2] proofnet Full_History: tok=614 mode=passthrough_full oom=False vram=6057MB gpu=56134ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=614, sha=22afe31a)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=614 mode=baseline oom=False vram=6057MB gpu=56230ms
+  [T2] proofnet Strip_Comments: tok=614 mode=baseline oom=False vram=6057MB gpu=56312ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=614, sha=22afe31a)
+  [T2] proofnet Full_History: tok=812 mode=passthrough_full oom=False vram=6101MB gpu=55591ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=812, sha=fad6ea11)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=812 mode=baseline oom=False vram=6101MB gpu=55132ms
+  [T2] proofnet Strip_Comments: tok=812 mode=baseline oom=False vram=6101MB gpu=55184ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=812, sha=fad6ea11)
+  [T2] proofnet Full_History: tok=656 mode=passthrough_full oom=False vram=6067MB gpu=55161ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=656, sha=f8a6bad7)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=656 mode=baseline oom=False vram=6067MB gpu=55219ms
+  [T2] proofnet Strip_Comments: tok=656 mode=baseline oom=False vram=6067MB gpu=55081ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=656, sha=f8a6bad7)
+  [T2] proofnet Full_History: tok=654 mode=passthrough_full oom=False vram=6067MB gpu=55162ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=654, sha=ba2132a9)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=654 mode=baseline oom=False vram=6067MB gpu=55175ms
+  [T2] proofnet Strip_Comments: tok=654 mode=baseline oom=False vram=6067MB gpu=55134ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=654, sha=ba2132a9)
+  [T2] proofnet Full_History: tok=962 mode=passthrough_full oom=False vram=6131MB gpu=55440ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=962, sha=2434eef6)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=962 mode=baseline oom=False vram=6131MB gpu=55182ms
+  [T2] proofnet Strip_Comments: tok=962 mode=baseline oom=False vram=6131MB gpu=55335ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=962, sha=2434eef6)
+  [T2] proofnet Full_History: tok=606 mode=passthrough_full oom=False vram=6055MB gpu=55164ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=606, sha=e1e45c72)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=606 mode=baseline oom=False vram=6055MB gpu=55246ms
+  [T2] proofnet Strip_Comments: tok=606 mode=baseline oom=False vram=6055MB gpu=55127ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=606, sha=e1e45c72)
+  [T2] proofnet Full_History: tok=662 mode=passthrough_full oom=False vram=6067MB gpu=55295ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=662, sha=7d58d361)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=662 mode=baseline oom=False vram=6067MB gpu=55452ms
+  [T2] proofnet Strip_Comments: tok=662 mode=baseline oom=False vram=6067MB gpu=55344ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=662, sha=7d58d361)
+  [T2] proofnet Full_History: tok=640 mode=passthrough_full oom=False vram=6064MB gpu=55472ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=640, sha=e3d9b62f)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=640 mode=baseline oom=False vram=6064MB gpu=55401ms
+  [T2] proofnet Strip_Comments: tok=640 mode=baseline oom=False vram=6064MB gpu=55498ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=640, sha=e3d9b62f)
+  [T2] proofnet Full_History: tok=365 mode=passthrough_full oom=False vram=6000MB gpu=14690ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=365, sha=b28f8f4d)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=365 mode=baseline oom=False vram=6000MB gpu=14777ms
+  [T2] proofnet Strip_Comments: tok=365 mode=baseline oom=False vram=6000MB gpu=14700ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=365, sha=b28f8f4d)
+  [T2] proofnet Full_History: tok=374 mode=passthrough_full oom=False vram=6003MB gpu=17130ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=374, sha=65dc49be)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=374 mode=baseline oom=False vram=6003MB gpu=17138ms
+  [T2] proofnet Strip_Comments: tok=374 mode=baseline oom=False vram=6003MB gpu=17091ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=374, sha=65dc49be)
+  [T2] proofnet Full_History: tok=708 mode=passthrough_full oom=False vram=6078MB gpu=55352ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=708, sha=82717de3)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=708 mode=baseline oom=False vram=6078MB gpu=55476ms
+  [T2] proofnet Strip_Comments: tok=708 mode=baseline oom=False vram=6078MB gpu=55482ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=708, sha=82717de3)
+  [T2] proofnet Full_History: tok=712 mode=passthrough_full oom=False vram=6079MB gpu=41991ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=712, sha=f10a26f6)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=712 mode=baseline oom=False vram=6079MB gpu=42058ms
+  [T2] proofnet Strip_Comments: tok=712 mode=baseline oom=False vram=6079MB gpu=42093ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=712, sha=f10a26f6)
+  [T2] proofnet Full_History: tok=616 mode=passthrough_full oom=False vram=6057MB gpu=55432ms
+  [T2] proofnet Sliding_Window_Recent: REUSED from Full_History (tok=616, sha=41d11f00)
+  [T2] proofnet Syntactic_G1G2_Fixed: tok=616 mode=baseline oom=False vram=6057MB gpu=55457ms
+  [T2] proofnet Strip_Comments: tok=616 mode=baseline oom=False vram=6057MB gpu=55574ms
+  [T2] proofnet Graph_RePrompt: REUSED from Full_History (tok=616, sha=41d11f00)
+[Turn 2 Stage B] Active Lean workers=6 (rss_limit=5800 MB, rss_anon_limit=2500 MB, jobs=321)
+[Turn 2 Stage B] C3 sha256 cache hits=431 misses=637 entries=554
+[Turn 2 Stage B] Closed 6 Lean worker(s) cleanly.
+
+=== SAVED SUMMARY: outputs/autoresearch_v32/eval_n120/eval_n120_summary.json ===

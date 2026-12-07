@@ -1,0 +1,15 @@
+=== U-DynaDAG v32 Integrity Verification Report ===
+eval_dir: outputs/autoresearch_v32/eval_n120
+prepared: outputs/autoresearch_v32/splits/test_prepared_n220.json
+manifest: outputs/autoresearch_v32/splits/split_manifest.json
+tables_dir: outputs/autoresearch_v32/tables
+n_expected: 120, max_turns: 2, slice_spec: 1.5k_2.5k:30,2.5k_4.0k:30,gt_4.0k:40,proofnet_probe:20
+
+[PASS] Splits & Prepared Suite | dev=60 | test_prepared=220 | assertions=896
+[PASS] Deterministic Slice Provenance | file=eval_n120_slice.json | n=120 | counts={'1.5k_2.5k': 30, '2.5k_4.0k': 30, 'gt_4.0k': 40, 'proofnet_probe': 20} | assertions=11
+[PASS] JSONL Completeness, Schemas, <=3200 Cap & Passthrough Identity | items=120 | turns=1..2 | assertions=16011
+[PASS] Independent Re-Aggregation & Stats vs eval_n120_summary.json | cohorts=8 | assertions=7071
+[PASS] Lean v4.15.0 Kernel Re-Verification (ALL) | verified=503 | max_rss=6386.8 MB
+[PASS] LaTeX .tex Table Number Parity Audit | files=2 (table1_main_5way_n120.tex, table2_stratified_and_turns.tex) | assertions=116
+
+ALL_ASSERTIONS_PASSED: total_checks=24608, elapsed_sec=1623.41

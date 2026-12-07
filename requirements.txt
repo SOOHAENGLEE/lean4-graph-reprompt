@@ -1,0 +1,14 @@
+# Core verification, statistics, and plotting
+numpy>=1.26
+scipy>=1.13
+matplotlib>=3.9
+pytest>=8.0
+psutil>=6.0
+
+# GPU evaluation & HuggingFace dataset preparation (optional for offline log audit)
+torch>=2.4
+transformers>=4.46
+accelerate>=1.0
+bitsandbytes>=0.45
+datasets>=3.0
+pyarrow>=17.0

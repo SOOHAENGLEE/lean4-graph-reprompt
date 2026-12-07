@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv*/
+venv/
+
+# Lean 4 / Lake build artifacts & Mathlib cache
+lean_mathlib_env/.lake/
+*.olean
+*.ilean
+*.trace
+
+# Model weights, caches, and OS metadata
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.parquet
+*:Zone.Identifier
+.DS_Store
+.env
+*.log.tmp
